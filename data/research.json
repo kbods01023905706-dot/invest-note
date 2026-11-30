@@ -1,12 +1,175 @@
 {
- "updated": "2026-11-30 07:02",
- "latest": "2026-11-27",
+ "updated": "2026-11-30 09:06",
+ "latest": "2026-11-30",
  "summary": {
-  "total": 16,
-  "up": 1,
-  "down": 2
+  "total": 10,
+  "up": 0,
+  "down": 0
  },
  "items": [
+  {
+   "idx": 654639,
+   "date": "2026-11-30",
+   "title": "아모레퍼시픽(090430) 화장품 Corporate Day 후기",
+   "name": "아모레퍼시픽",
+   "code": "090430",
+   "target": 200000,
+   "opinion": "Buy",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654639",
+   "prev": 200000,
+   "prev_date": "2026-10-30",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654638,
+   "date": "2026-11-30",
+   "title": "한국콜마(161890) 화장품 Corporate Day 후기",
+   "name": "한국콜마",
+   "code": "161890",
+   "target": 160000,
+   "opinion": "Buy",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654638",
+   "move": "신규"
+  },
+  {
+   "idx": 654637,
+   "date": "2026-11-30",
+   "title": "코스메카코리아(241710) 화장품 Corporate Day 후기",
+   "name": "코스메카코리아",
+   "code": "241710",
+   "target": 140000,
+   "opinion": "Buy",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654637",
+   "move": "신규"
+  },
+  {
+   "idx": 654636,
+   "date": "2026-11-30",
+   "title": "달바글로벌(483650) 화장품 Corporate Day 후기",
+   "name": "달바글로벌",
+   "code": "483650",
+   "target": 200000,
+   "opinion": "Buy",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654636",
+   "move": "신규"
+  },
+  {
+   "idx": 654635,
+   "date": "2026-11-30",
+   "title": "브이티(018290) 화장품 Corporate Day 후기",
+   "name": "브이티",
+   "code": "018290",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654635",
+   "move": "없음"
+  },
+  {
+   "idx": 654634,
+   "date": "2026-11-30",
+   "title": "코스맥스(192820) 화장품 Corporate Day 후기",
+   "name": "코스맥스",
+   "code": "192820",
+   "target": 370000,
+   "opinion": "Buy",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654634",
+   "move": "신규"
+  },
+  {
+   "idx": 654633,
+   "date": "2026-11-30",
+   "title": "아로마티카(0015N0) 화장품 Corporate Day 후기",
+   "name": "아로마티카",
+   "code": "0015N0",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "한유정",
+   "broker": "한화투자증권",
+   "points": [
+    "화장품 Corporate Day 후기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654633",
+   "move": "없음"
+  },
+  {
+   "idx": 654627,
+   "date": "2026-11-30",
+   "title": "S-Oil(010950) 여전한 공급병목",
+   "name": "S-Oil",
+   "code": "010950",
+   "target": 130000,
+   "opinion": "Buy",
+   "author": "노우호,황현식",
+   "broker": "메리츠증권",
+   "points": [
+    "여전한 공급병목"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654627",
+   "move": "신규"
+  },
+  {
+   "idx": 654626,
+   "date": "2026-11-30",
+   "title": "솔브레인(357780) 반등 기회는 남아있다",
+   "name": "솔브레인",
+   "code": "357780",
+   "target": 400000,
+   "opinion": "Buy",
+   "author": "류형근",
+   "broker": "대신증권",
+   "points": [
+    "반등 기회는 남아있다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654626",
+   "move": "신규"
+  },
+  {
+   "idx": 654625,
+   "date": "2026-11-30",
+   "title": "NHN(181710) 네오클라우드 기업으로 사업구조 개편 중",
+   "name": "NHN",
+   "code": "181710",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "네오클라우드 기업으로 사업구조 개편 중"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654625",
+   "move": "신규"
+  },
   {
    "idx": 654619,
    "date": "2026-11-27",
