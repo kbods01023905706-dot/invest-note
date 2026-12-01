@@ -1,12 +1,60 @@
 {
- "updated": "2026-11-30 21:34",
- "latest": "2026-11-30",
+ "updated": "2026-12-01 09:10",
+ "latest": "2026-12-01",
  "summary": {
-  "total": 17,
+  "total": 3,
   "up": 0,
-  "down": 1
+  "down": 0
  },
  "items": [
+  {
+   "idx": 654682,
+   "date": "2026-12-01",
+   "title": "라파스(214260) 용해성 마이크로니들 패치 전문 기업",
+   "name": "라파스",
+   "code": "214260",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "서진경,이금민",
+   "broker": "한국IR협의회",
+   "points": [
+    "용해성 마이크로니들 패치 전문 기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654682",
+   "move": "없음"
+  },
+  {
+   "idx": 654681,
+   "date": "2026-12-01",
+   "title": "아난티(025980) 새로운 도약을 준비하는 시점",
+   "name": "아난티",
+   "code": "025980",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "조영환,김혜인",
+   "broker": "한국IR협의회",
+   "points": [
+    "새로운 도약을 준비하는 시점"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654681",
+   "move": "없음"
+  },
+  {
+   "idx": 654679,
+   "date": "2026-12-01",
+   "title": "KH바텍(060720) 정밀가공의 두 번째 전성기",
+   "name": "KH바텍",
+   "code": "060720",
+   "target": 19000,
+   "opinion": "Buy",
+   "author": "양승수",
+   "broker": "메리츠증권",
+   "points": [
+    "정밀가공의 두 번째 전성기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654679",
+   "move": "신규"
+  },
   {
    "idx": 654664,
    "date": "2026-11-30",
@@ -1109,270 +1157,6 @@
    "prev_date": "2026-10-23",
    "chg": 12.0,
    "move": "상향"
-  },
-  {
-   "idx": 654476,
-   "date": "2026-11-23",
-   "title": "팬오션(028670) 벌크의 안정적인 이익과 탱커 선대 확대",
-   "name": "팬오션",
-   "code": "028670",
-   "target": 8500,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "벌크의 안정적인 이익과 탱커 선대 확대"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654476",
-   "prev": 8500,
-   "prev_date": "2026-11-03",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654475,
-   "date": "2026-11-23",
-   "title": "CJ대한통운(000120) 실적 회복 예상되나, 단가 회복 시점은 여전히 불확실",
-   "name": "CJ대한통운",
-   "code": "000120",
-   "target": 100000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "실적 회복 예상되나, 단가 회복 시점은 여전히 불확실"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654475",
-   "move": "신규"
-  },
-  {
-   "idx": 654474,
-   "date": "2026-11-23",
-   "title": "대한항공(003490) 유가 부담 완화와 합병 시너지 본격화",
-   "name": "대한항공",
-   "code": "003490",
-   "target": 40000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "유가 부담 완화와 합병 시너지 본격화"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654474",
-   "prev": 40000,
-   "prev_date": "2026-10-19",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654473,
-   "date": "2026-11-23",
-   "title": "고려아연(010130) 본격 성장은 28년 이후, 중장기 최선호주",
-   "name": "고려아연",
-   "code": "010130",
-   "target": 1250000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "본격 성장은 28년 이후, 중장기 최선호주"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654473",
-   "prev": 1250000,
-   "prev_date": "2026-11-06",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654472,
-   "date": "2026-11-23",
-   "title": "POSCO홀딩스(005490) 불확실한 시기 업종 내 대안주",
-   "name": "POSCO홀딩스",
-   "code": "005490",
-   "target": 400000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "불확실한 시기 업종 내 대안주"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654472",
-   "prev": 400000,
-   "prev_date": "2026-11-03",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654471,
-   "date": "2026-11-23",
-   "title": "세아베스틸지주(001430) 27년 업종 최선호주 유지",
-   "name": "세아베스틸지주",
-   "code": "001430",
-   "target": 45000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "27년 업종 최선호주 유지"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654471",
-   "prev": 45000,
-   "prev_date": "2026-10-30",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654465,
-   "date": "2026-11-23",
-   "title": "인텔리안테크(189300) 4Q 최대 실적 전망, 저평가 구간 진입",
-   "name": "인텔리안테크",
-   "code": "189300",
-   "target": 100000,
-   "opinion": "Buy",
-   "author": "백종민",
-   "broker": "유안타증권",
-   "points": [
-    "4Q 최대 실적 전망, 저평가 구간 진입"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654465",
-   "move": "신규"
-  },
-  {
-   "idx": 654464,
-   "date": "2026-11-23",
-   "title": "유나이티드제약(033270) 쌓여가는 현금, 주주 환원 확대 기대",
-   "name": "유나이티드제약",
-   "code": "033270",
-   "target": 27000,
-   "opinion": "Buy",
-   "author": "하현수",
-   "broker": "유안타증권",
-   "points": [
-    "쌓여가는 현금, 주주 환원 확대 기대"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654464",
-   "move": "신규"
-  },
-  {
-   "idx": 654463,
-   "date": "2026-11-23",
-   "title": "종근당(185750) 성장 모멘텀이 필요",
-   "name": "종근당",
-   "code": "185750",
-   "target": 97000,
-   "opinion": "Buy",
-   "author": "하현수",
-   "broker": "유안타증권",
-   "points": [
-    "성장 모멘텀이 필요"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654463",
-   "move": "신규"
-  },
-  {
-   "idx": 654436,
-   "date": "2026-11-23",
-   "title": "롯데관광개발(032350) 역대 최고 실적과 그렇지 못한 주가 = 기회",
-   "name": "롯데관광개발",
-   "code": "032350",
-   "target": 25000,
-   "opinion": "매수",
-   "author": "나승두",
-   "broker": "SK증권",
-   "points": [
-    "역대 최고 실적과 그렇지 못한 주가 = 기회"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654436",
-   "move": "신규"
-  },
-  {
-   "idx": 654435,
-   "date": "2026-11-23",
-   "title": "파라다이스(034230) 숫자 돌아왔고, 내용은 더 좋아졌다",
-   "name": "파라다이스",
-   "code": "034230",
-   "target": 25000,
-   "opinion": "매수",
-   "author": "나승두",
-   "broker": "SK증권",
-   "points": [
-    "숫자 돌아왔고, 내용은 더 좋아졌다"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654435",
-   "move": "신규"
-  },
-  {
-   "idx": 654434,
-   "date": "2026-11-23",
-   "title": "KB금융(105560) 안정감은 단연 1등",
-   "name": "KB금융",
-   "code": "105560",
-   "target": 213000,
-   "opinion": "매수",
-   "author": "장영임",
-   "broker": "SK증권",
-   "points": [
-    "안정감은 단연 1등"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654434",
-   "prev": 213000,
-   "prev_date": "2026-10-30",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654433,
-   "date": "2026-11-23",
-   "title": "우리금융지주(316140) 2027년 이익도, 환원도 가장 눈에 띈다",
-   "name": "우리금융지주",
-   "code": "316140",
-   "target": 43000,
-   "opinion": "매수",
-   "author": "장영임",
-   "broker": "SK증권",
-   "points": [
-    "2027년 이익도, 환원도 가장 눈에 띈다"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654433",
-   "prev": 43000,
-   "prev_date": "2026-10-07",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654432,
-   "date": "2026-11-23",
-   "title": "코스맥스엔비티(222040) 디톡스 끝, 벌크업 시작",
-   "name": "코스맥스엔비티",
-   "code": "222040",
-   "target": null,
-   "opinion": "투자의견없음",
-   "author": "서진경,이금민",
-   "broker": "한국IR협의회",
-   "points": [
-    "디톡스 끝, 벌크업 시작"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654432",
-   "move": "없음"
-  },
-  {
-   "idx": 654427,
-   "date": "2026-11-23",
-   "title": "파인엠텍(441270) AI 없이도 ‘Fine’",
-   "name": "파인엠텍",
-   "code": "441270",
-   "target": 13000,
-   "opinion": "Buy",
-   "author": "양승수",
-   "broker": "메리츠증권",
-   "points": [
-    "AI 없이도 ‘Fine’"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654427",
-   "prev": 15000,
-   "prev_date": "2026-10-12",
-   "chg": -13.3,
-   "move": "하향"
   }
  ],
  "source": "한경 컨센서스 기업 리포트",
