@@ -1,24 +1,88 @@
 {
- "updated": "2026-12-01 09:10",
+ "updated": "2026-12-01 18:20",
  "latest": "2026-12-01",
  "summary": {
-  "total": 3,
+  "total": 7,
   "up": 0,
   "down": 0
  },
  "items": [
   {
+   "idx": 654694,
+   "date": "2026-12-01",
+   "title": "лҢҖмЈјм „мһҗмһ¬лЈҢ(078600) лҢҖмЈј, мқҙм ңлҠ” мҡ°мЈј",
+   "name": "лҢҖмЈјм „мһҗмһ¬лЈҢ",
+   "code": "078600",
+   "target": 135000,
+   "opinion": "Buy",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
+   "points": [
+    "лҢҖмЈј, мқҙм ңлҠ” мҡ°мЈј"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654694",
+   "move": "신규"
+  },
+  {
+   "idx": 654693,
+   "date": "2026-12-01",
+   "title": "лӮҳл…ёмӢ мҶҢмһ¬(121600) лӮҳл…ём—җм„ң мҡ°мЈјк№Ңм§Җ",
+   "name": "лӮҳл…ёмӢ мҶҢмһ¬",
+   "code": "121600",
+   "target": 115000,
+   "opinion": "Buy",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
+   "points": [
+    "лӮҳл…ём—җм„ң мҡ°мЈјк№Ңм§Җ"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654693",
+   "move": "신규"
+  },
+  {
+   "idx": 654692,
+   "date": "2026-12-01",
+   "title": "мӮјм„ұSDI(006400) м—°л§җ м—°мҙҲ ESS мҲҳмЈј лӘЁл©ҳн…Җ мқҙм–ҙм§Ҳ м „л§қ",
+   "name": "мӮјм„ұSDI",
+   "code": "006400",
+   "target": 800000,
+   "opinion": "Buy",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
+   "points": [
+    "м—°л§җ м—°мҙҲ ESS мҲҳмЈј лӘЁл©ҳн…Җ мқҙм–ҙм§Ҳ м „л§қ"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654692",
+   "move": "신규"
+  },
+  {
+   "idx": 654691,
+   "date": "2026-12-01",
+   "title": "LGм—җл„Ҳм§ҖмҶ”лЈЁм…ҳ(373220) лҜјмЈјлӢ№ мӨ‘к°„м„ кұ° лё”лЈЁмӣЁмқҙлёҢ, мҳӨнһҲл Ө лҚ” мўӢмқ„ мҲҳ мһҲлӢӨ",
+   "name": "LGм—җл„Ҳм§ҖмҶ”лЈЁм…ҳ",
+   "code": "373220",
+   "target": 500000,
+   "opinion": "Buy",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
+   "points": [
+    "лҜјмЈјлӢ№ мӨ‘к°„м„ кұ° лё”лЈЁмӣЁмқҙлёҢ, мҳӨнһҲл Ө лҚ” мўӢмқ„ мҲҳ мһҲлӢӨ"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654691",
+   "move": "신규"
+  },
+  {
    "idx": 654682,
    "date": "2026-12-01",
-   "title": "라파스(214260) 용해성 마이크로니들 패치 전문 기업",
-   "name": "라파스",
+   "title": "лқјнҢҢмҠӨ(214260) мҡ©н•ҙм„ұ л§ҲмқҙнҒ¬лЎңлӢҲл“Ө нҢЁм№ҳ м „л¬ё кё°м—…",
+   "name": "лқјнҢҢмҠӨ",
    "code": "214260",
    "target": null,
-   "opinion": "투자의견없음",
-   "author": "서진경,이금민",
-   "broker": "한국IR협의회",
+   "opinion": "нҲ¬мһҗмқҳкІ¬м—ҶмқҢ",
+   "author": "м„ңм§„кІҪ,мқҙкёҲлҜј",
+   "broker": "н•ңкөӯIRнҳ‘мқҳнҡҢ",
    "points": [
-    "용해성 마이크로니들 패치 전문 기업"
+    "мҡ©н•ҙм„ұ л§ҲмқҙнҒ¬лЎңлӢҲл“Ө нҢЁм№ҳ м „л¬ё кё°м—…"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654682",
    "move": "없음"
@@ -26,15 +90,15 @@
   {
    "idx": 654681,
    "date": "2026-12-01",
-   "title": "아난티(025980) 새로운 도약을 준비하는 시점",
-   "name": "아난티",
+   "title": "м•„лӮңнӢ°(025980) мғҲлЎңмҡҙ лҸ„м•Ҫмқ„ мӨҖл№„н•ҳлҠ” мӢңм җ",
+   "name": "м•„лӮңнӢ°",
    "code": "025980",
    "target": null,
-   "opinion": "투자의견없음",
-   "author": "조영환,김혜인",
-   "broker": "한국IR협의회",
+   "opinion": "нҲ¬мһҗмқҳкІ¬м—ҶмқҢ",
+   "author": "мЎ°мҳҒнҷҳ,к№Җнҳңмқё",
+   "broker": "н•ңкөӯIRнҳ‘мқҳнҡҢ",
    "points": [
-    "새로운 도약을 준비하는 시점"
+    "мғҲлЎңмҡҙ лҸ„м•Ҫмқ„ мӨҖл№„н•ҳлҠ” мӢңм җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654681",
    "move": "없음"
@@ -42,15 +106,15 @@
   {
    "idx": 654679,
    "date": "2026-12-01",
-   "title": "KH바텍(060720) 정밀가공의 두 번째 전성기",
-   "name": "KH바텍",
+   "title": "KHл°”н…Қ(060720) м •л°Җк°Җкіөмқҳ л‘җ лІҲм§ё м „м„ұкё°",
+   "name": "KHл°”н…Қ",
    "code": "060720",
    "target": 19000,
    "opinion": "Buy",
-   "author": "양승수",
-   "broker": "메리츠증권",
+   "author": "м–‘мҠ№мҲҳ",
+   "broker": "л©”лҰ¬мё мҰқк¶Ң",
    "points": [
-    "정밀가공의 두 번째 전성기"
+    "м •л°Җк°Җкіөмқҳ л‘җ лІҲм§ё м „м„ұкё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654679",
    "move": "신규"
@@ -58,15 +122,15 @@
   {
    "idx": 654664,
    "date": "2026-11-30",
-   "title": "삼현(437730) 휴머노이드 K-Actuator 나도 한다",
-   "name": "삼현",
+   "title": "мӮјнҳ„(437730) нңҙлЁёл…ёмқҙл“ң K-Actuator лӮҳлҸ„ н•ңлӢӨ",
+   "name": "мӮјнҳ„",
    "code": "437730",
    "target": 75000,
-   "opinion": "매수",
-   "author": "김혜빈",
-   "broker": "IBK투자증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "к№Җнҳңл№Ҳ",
+   "broker": "IBKнҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "휴머노이드 K-Actuator 나도 한다"
+    "нңҙлЁёл…ёмқҙл“ң K-Actuator лӮҳлҸ„ н•ңлӢӨ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654664",
    "move": "신규"
@@ -74,53 +138,47 @@
   {
    "idx": 654658,
    "date": "2026-11-30",
-   "title": "롯데지주(004990) 롯데바이오로직스 방문 후기",
-   "name": "롯데지주",
+   "title": "лЎҜлҚ°м§ҖмЈј(004990) лЎҜлҚ°л°”мқҙмҳӨлЎңм§ҒмҠӨ л°©л¬ё нӣ„кё°",
+   "name": "лЎҜлҚ°м§ҖмЈј",
    "code": "004990",
    "target": 33000,
-   "opinion": "매수",
-   "author": "최관순",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мөңкҙҖмҲң",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "롯데바이오로직스 방문 후기"
+    "лЎҜлҚ°л°”мқҙмҳӨлЎңм§ҒмҠӨ л°©л¬ё нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654658",
-   "prev": 33000,
-   "prev_date": "2026-09-03",
-   "chg": 0.0,
-   "move": "유지"
+   "move": "신규"
   },
   {
    "idx": 654654,
    "date": "2026-11-30",
-   "title": "LG화학(051910) 업데이트: 2차 PRS와 기업가치 제고 계획",
-   "name": "LG화학",
+   "title": "LGнҷ”н•ҷ(051910) м—…лҚ°мқҙнҠё: 2м°Ё PRSмҷҖ кё°м—…к°Җм№ҳ м ңкі кі„нҡҚ",
+   "name": "LGнҷ”н•ҷ",
    "code": "051910",
    "target": 239000,
    "opinion": "Hold",
-   "author": "정경희",
-   "broker": "LS증권",
+   "author": "м •кІҪнқ¬",
+   "broker": "LSмҰқк¶Ң",
    "points": [
-    "업데이트: 2차 PRS와 기업가치 제고 계획"
+    "м—…лҚ°мқҙнҠё: 2м°Ё PRSмҷҖ кё°м—…к°Җм№ҳ м ңкі кі„нҡҚ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654654",
-   "prev": 287000,
-   "prev_date": "2026-10-19",
-   "chg": -16.7,
-   "move": "하향"
+   "move": "신규"
   },
   {
    "idx": 654653,
    "date": "2026-11-30",
-   "title": "제주항공(089590) 재도약의 시간",
-   "name": "제주항공",
+   "title": "м ңмЈјн•ӯкіө(089590) мһ¬лҸ„м•Ҫмқҳ мӢңк°„",
+   "name": "м ңмЈјн•ӯкіө",
    "code": "089590",
    "target": 8000,
    "opinion": "Hold",
-   "author": "이재혁",
-   "broker": "LS증권",
+   "author": "мқҙмһ¬нҳҒ",
+   "broker": "LSмҰқк¶Ң",
    "points": [
-    "재도약의 시간"
+    "мһ¬лҸ„м•Ҫмқҳ мӢңк°„"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654653",
    "move": "신규"
@@ -128,15 +186,15 @@
   {
    "idx": 654652,
    "date": "2026-11-30",
-   "title": "아모텍(052710) 광네트워크용 MLCC 중심의 성장",
-   "name": "아모텍",
+   "title": "м•„лӘЁн…Қ(052710) кҙ‘л„ӨнҠёмӣҢнҒ¬мҡ© MLCC мӨ‘мӢ¬мқҳ м„ұмһҘ",
+   "name": "м•„лӘЁн…Қ",
    "code": "052710",
    "target": 20000,
    "opinion": "Buy",
-   "author": "고의영, 박정하",
-   "broker": "iM증권",
+   "author": "кі мқҳмҳҒ, л°•м •н•ҳ",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "광네트워크용 MLCC 중심의 성장"
+    "кҙ‘л„ӨнҠёмӣҢнҒ¬мҡ© MLCC мӨ‘мӢ¬мқҳ м„ұмһҘ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654652",
    "move": "신규"
@@ -144,15 +202,15 @@
   {
    "idx": 654647,
    "date": "2026-11-30",
-   "title": "누보(332290) 완효성 코팅비료와 말차 수출로 주목받는 K-농업 기업",
-   "name": "누보",
+   "title": "лҲ„ліҙ(332290) мҷ„нҡЁм„ұ мҪ”нҢ…л№„лЈҢмҷҖ л§җм°Ё мҲҳм¶ңлЎң мЈјлӘ©л°ӣлҠ” K-лҶҚм—… кё°м—…",
+   "name": "лҲ„ліҙ",
    "code": "332290",
    "target": null,
-   "opinion": "투자의견없음",
-   "author": "이나연,권지승",
-   "broker": "한국IR협의회",
+   "opinion": "нҲ¬мһҗмқҳкІ¬м—ҶмқҢ",
+   "author": "мқҙлӮҳм—°,к¶Ңм§ҖмҠ№",
+   "broker": "н•ңкөӯIRнҳ‘мқҳнҡҢ",
    "points": [
-    "완효성 코팅비료와 말차 수출로 주목받는 K-농업 기업"
+    "мҷ„нҡЁм„ұ мҪ”нҢ…л№„лЈҢмҷҖ л§җм°Ё мҲҳм¶ңлЎң мЈјлӘ©л°ӣлҠ” K-лҶҚм—… кё°м—…"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654647",
    "move": "없음"
@@ -160,15 +218,15 @@
   {
    "idx": 654646,
    "date": "2026-11-30",
-   "title": "폴레드(487580) 유아용품의 영역을 넓혀가는 기업",
-   "name": "폴레드",
+   "title": "нҸҙл Ҳл“ң(487580) мң м•„мҡ©н’Ҳмқҳ мҳҒм—ӯмқ„ л„“нҳҖк°ҖлҠ” кё°м—…",
+   "name": "нҸҙл Ҳл“ң",
    "code": "487580",
    "target": null,
-   "opinion": "투자의견없음",
-   "author": "채윤석,정수현",
-   "broker": "한국IR협의회",
+   "opinion": "нҲ¬мһҗмқҳкІ¬м—ҶмқҢ",
+   "author": "мұ„мңӨм„қ,м •мҲҳнҳ„",
+   "broker": "н•ңкөӯIRнҳ‘мқҳнҡҢ",
    "points": [
-    "유아용품의 영역을 넓혀가는 기업"
+    "мң м•„мҡ©н’Ҳмқҳ мҳҒм—ӯмқ„ л„“нҳҖк°ҖлҠ” кё°м—…"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654646",
    "move": "없음"
@@ -176,34 +234,31 @@
   {
    "idx": 654639,
    "date": "2026-11-30",
-   "title": "아모레퍼시픽(090430) 화장품 Corporate Day 후기",
-   "name": "아모레퍼시픽",
+   "title": "м•„лӘЁл ҲнҚјмӢңн”Ҫ(090430) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "м•„лӘЁл ҲнҚјмӢңн”Ҫ",
    "code": "090430",
    "target": 200000,
    "opinion": "Buy",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654639",
-   "prev": 200000,
-   "prev_date": "2026-10-30",
-   "chg": 0.0,
-   "move": "유지"
+   "move": "신규"
   },
   {
    "idx": 654638,
    "date": "2026-11-30",
-   "title": "한국콜마(161890) 화장품 Corporate Day 후기",
-   "name": "한국콜마",
+   "title": "н•ңкөӯмҪңл§Ҳ(161890) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "н•ңкөӯмҪңл§Ҳ",
    "code": "161890",
    "target": 160000,
    "opinion": "Buy",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654638",
    "move": "신규"
@@ -211,15 +266,15 @@
   {
    "idx": 654637,
    "date": "2026-11-30",
-   "title": "코스메카코리아(241710) 화장품 Corporate Day 후기",
-   "name": "코스메카코리아",
+   "title": "мҪ”мҠӨл©”м№ҙмҪ”лҰ¬м•„(241710) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "мҪ”мҠӨл©”м№ҙмҪ”лҰ¬м•„",
    "code": "241710",
    "target": 140000,
    "opinion": "Buy",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654637",
    "move": "신규"
@@ -227,15 +282,15 @@
   {
    "idx": 654636,
    "date": "2026-11-30",
-   "title": "달바글로벌(483650) 화장품 Corporate Day 후기",
-   "name": "달바글로벌",
+   "title": "лӢ¬л°”кёҖлЎңлІҢ(483650) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "лӢ¬л°”кёҖлЎңлІҢ",
    "code": "483650",
    "target": 200000,
    "opinion": "Buy",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654636",
    "move": "신규"
@@ -243,15 +298,15 @@
   {
    "idx": 654635,
    "date": "2026-11-30",
-   "title": "브이티(018290) 화장품 Corporate Day 후기",
-   "name": "브이티",
+   "title": "лёҢмқҙнӢ°(018290) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "лёҢмқҙнӢ°",
    "code": "018290",
    "target": null,
    "opinion": "Not Rated",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654635",
    "move": "없음"
@@ -259,31 +314,34 @@
   {
    "idx": 654634,
    "date": "2026-11-30",
-   "title": "코스맥스(192820) 화장품 Corporate Day 후기",
-   "name": "코스맥스",
+   "title": "мҪ”мҠӨл§ҘмҠӨ(192820) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "мҪ”мҠӨл§ҘмҠӨ",
    "code": "192820",
    "target": 370000,
    "opinion": "Buy",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654634",
-   "move": "신규"
+   "prev": 370000,
+   "prev_date": "2026-11-12",
+   "chg": 0.0,
+   "move": "유지"
   },
   {
    "idx": 654633,
    "date": "2026-11-30",
-   "title": "아로마티카(0015N0) 화장품 Corporate Day 후기",
-   "name": "아로마티카",
+   "title": "м•„лЎңл§ҲнӢ°м№ҙ(0015N0) нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°",
+   "name": "м•„лЎңл§ҲнӢ°м№ҙ",
    "code": "0015N0",
    "target": null,
    "opinion": "Not Rated",
-   "author": "한유정",
-   "broker": "한화투자증권",
+   "author": "н•ңмң м •",
+   "broker": "н•ңнҷ”нҲ¬мһҗмҰқк¶Ң",
    "points": [
-    "화장품 Corporate Day 후기"
+    "нҷ”мһҘн’Ҳ Corporate Day нӣ„кё°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654633",
    "move": "없음"
@@ -291,15 +349,15 @@
   {
    "idx": 654627,
    "date": "2026-11-30",
-   "title": "S-Oil(010950) 여전한 공급병목",
+   "title": "S-Oil(010950) м—¬м „н•ң кіөкёүлі‘лӘ©",
    "name": "S-Oil",
    "code": "010950",
    "target": 130000,
    "opinion": "Buy",
-   "author": "노우호,황현식",
-   "broker": "메리츠증권",
+   "author": "л…ёмҡ°нҳё,нҷ©нҳ„мӢқ",
+   "broker": "л©”лҰ¬мё мҰқк¶Ң",
    "points": [
-    "여전한 공급병목"
+    "м—¬м „н•ң кіөкёүлі‘лӘ©"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654627",
    "move": "신규"
@@ -307,15 +365,15 @@
   {
    "idx": 654626,
    "date": "2026-11-30",
-   "title": "솔브레인(357780) 반등 기회는 남아있다",
-   "name": "솔브레인",
+   "title": "мҶ”лёҢл Ҳмқё(357780) л°ҳл“ұ кё°нҡҢлҠ” лӮЁм•„мһҲлӢӨ",
+   "name": "мҶ”лёҢл Ҳмқё",
    "code": "357780",
    "target": 400000,
    "opinion": "Buy",
-   "author": "류형근",
-   "broker": "대신증권",
+   "author": "лҘҳнҳ•к·ј",
+   "broker": "лҢҖмӢ мҰқк¶Ң",
    "points": [
-    "반등 기회는 남아있다"
+    "л°ҳл“ұ кё°нҡҢлҠ” лӮЁм•„мһҲлӢӨ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654626",
    "move": "신규"
@@ -323,15 +381,15 @@
   {
    "idx": 654625,
    "date": "2026-11-30",
-   "title": "NHN(181710) 네오클라우드 기업으로 사업구조 개편 중",
+   "title": "NHN(181710) л„ӨмҳӨнҒҙлқјмҡ°л“ң кё°м—…мңјлЎң мӮ¬м—…кө¬мЎ° к°ңнҺё мӨ‘",
    "name": "NHN",
    "code": "181710",
    "target": 85000,
    "opinion": "Buy",
-   "author": "정해창",
-   "broker": "대신증권",
+   "author": "м •н•ҙм°Ҫ",
+   "broker": "лҢҖмӢ мҰқк¶Ң",
    "points": [
-    "네오클라우드 기업으로 사업구조 개편 중"
+    "л„ӨмҳӨнҒҙлқјмҡ°л“ң кё°м—…мңјлЎң мӮ¬м—…кө¬мЎ° к°ңнҺё мӨ‘"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654625",
    "move": "신규"
@@ -339,34 +397,31 @@
   {
    "idx": 654619,
    "date": "2026-11-27",
-   "title": "현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀",
-   "name": "현대모비스",
+   "title": "нҳ„лҢҖлӘЁл№„мҠӨ(012330) м—…мў… лӮҙм—җм„ң к°ҖмһҘ мўӢмқҖ мқҙмқө лӘЁл©ҳн…Җ",
+   "name": "нҳ„лҢҖлӘЁл№„мҠӨ",
    "code": "012330",
    "target": 580000,
    "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "업종 내에서 가장 좋은 이익 모멘텀"
+    "м—…мў… лӮҙм—җм„ң к°ҖмһҘ мўӢмқҖ мқҙмқө лӘЁл©ҳн…Җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654619",
-   "prev": 580000,
-   "prev_date": "2026-11-02",
-   "chg": 0.0,
-   "move": "유지"
+   "move": "신규"
   },
   {
    "idx": 654618,
    "date": "2026-11-27",
-   "title": "두산로보틱스(454910) 수주를 통한 증명이 필요할 27년",
-   "name": "두산로보틱스",
+   "title": "л‘җмӮ°лЎңліҙнӢұмҠӨ(454910) мҲҳмЈјлҘј нҶөн•ң мҰқлӘ…мқҙ н•„мҡ”н• 27л…„",
+   "name": "л‘җмӮ°лЎңліҙнӢұмҠӨ",
    "code": "454910",
    "target": 70000,
    "opinion": "Buy",
-   "author": "이상수",
-   "broker": "iM증권",
+   "author": "мқҙмғҒмҲҳ",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "수주를 통한 증명이 필요할 27년"
+    "мҲҳмЈјлҘј нҶөн•ң мҰқлӘ…мқҙ н•„мҡ”н• 27л…„"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654618",
    "move": "신규"
@@ -374,53 +429,47 @@
   {
    "idx": 654617,
    "date": "2026-11-27",
-   "title": "현대차(005380) 내수가 반등하고 HMGMA 가동률도 올라와준다면",
-   "name": "현대차",
+   "title": "нҳ„лҢҖм°Ё(005380) лӮҙмҲҳк°Җ л°ҳл“ұн•ҳкі HMGMA к°ҖлҸҷлҘ лҸ„ мҳ¬лқјмҷҖмӨҖлӢӨл©ҙ",
+   "name": "нҳ„лҢҖм°Ё",
    "code": "005380",
    "target": 600000,
    "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "내수가 반등하고 HMGMA 가동률도 올라와준다면"
+    "лӮҙмҲҳк°Җ л°ҳл“ұн•ҳкі HMGMA к°ҖлҸҷлҘ лҸ„ мҳ¬лқјмҷҖмӨҖлӢӨл©ҙ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654617",
-   "prev": 600000,
-   "prev_date": "2026-10-30",
-   "chg": 0.0,
-   "move": "유지"
+   "move": "신규"
   },
   {
    "idx": 654616,
    "date": "2026-11-27",
-   "title": "HD현대중공업(329180) 마지막까지 가져갈 조선사",
-   "name": "HD현대중공업",
+   "title": "HDнҳ„лҢҖмӨ‘кіөм—…(329180) л§Ҳм§Җл§үк№Ңм§Җ к°Җм ёк°Ҳ мЎ°м„ мӮ¬",
+   "name": "HDнҳ„лҢҖмӨ‘кіөм—…",
    "code": "329180",
    "target": 460000,
    "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "마지막까지 가져갈 조선사"
+    "л§Ҳм§Җл§үк№Ңм§Җ к°Җм ёк°Ҳ мЎ°м„ мӮ¬"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654616",
-   "prev": 530000,
-   "prev_date": "2026-10-29",
-   "chg": -13.2,
-   "move": "하향"
+   "move": "신규"
   },
   {
    "idx": 654615,
    "date": "2026-11-27",
-   "title": "한화오션(042660) 높은산 깊은 골",
-   "name": "한화오션",
+   "title": "н•ңнҷ”мҳӨм…ҳ(042660) лҶ’мқҖмӮ° к№ҠмқҖ кіЁ",
+   "name": "н•ңнҷ”мҳӨм…ҳ",
    "code": "042660",
    "target": 70000,
    "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "높은산 깊은 골"
+    "лҶ’мқҖмӮ° к№ҠмқҖ кіЁ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654615",
    "move": "신규"
@@ -428,34 +477,31 @@
   {
    "idx": 654614,
    "date": "2026-11-27",
-   "title": "삼성중공업(010140) 변동성이 커질 수록 빛나는 조선사",
-   "name": "삼성중공업",
+   "title": "мӮјм„ұмӨ‘кіөм—…(010140) ліҖлҸҷм„ұмқҙ м»Өм§Ҳ мҲҳлЎқ л№ӣлӮҳлҠ” мЎ°м„ мӮ¬",
+   "name": "мӮјм„ұмӨ‘кіөм—…",
    "code": "010140",
    "target": 24000,
    "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
+   "author": "лҰ¬м„ңм№ҳм„јн„°",
+   "broker": "iMмҰқк¶Ң",
    "points": [
-    "변동성이 커질 수록 빛나는 조선사"
+    "ліҖлҸҷм„ұмқҙ м»Өм§Ҳ мҲҳлЎқ л№ӣлӮҳлҠ” мЎ°м„ мӮ¬"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654614",
-   "prev": 28000,
-   "prev_date": "2026-10-30",
-   "chg": -14.3,
-   "move": "하향"
+   "move": "신규"
   },
   {
    "idx": 654604,
    "date": "2026-11-27",
-   "title": "보령(003850) 수출 확대와 국내 영업망 확장에 주목",
-   "name": "보령",
+   "title": "ліҙл №(003850) мҲҳм¶ң нҷ•лҢҖмҷҖ көӯлӮҙ мҳҒм—…л§қ нҷ•мһҘм—җ мЈјлӘ©",
+   "name": "ліҙл №",
    "code": "003850",
    "target": 14000,
-   "opinion": "매수",
-   "author": "이선경",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мқҙм„ кІҪ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "수출 확대와 국내 영업망 확장에 주목"
+    "мҲҳм¶ң нҷ•лҢҖмҷҖ көӯлӮҙ мҳҒм—…л§қ нҷ•мһҘм—җ мЈјлӘ©"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654604",
    "move": "신규"
@@ -463,15 +509,15 @@
   {
    "idx": 654603,
    "date": "2026-11-27",
-   "title": "동아제약(000640) 본업 성장에 지배구조 개편 효과까지",
-   "name": "동아제약",
+   "title": "лҸҷм•„м ңм•Ҫ(000640) ліём—… м„ұмһҘм—җ м§Җл°°кө¬мЎ° к°ңнҺё нҡЁкіјк№Ңм§Җ",
+   "name": "лҸҷм•„м ңм•Ҫ",
    "code": "000640",
    "target": 150000,
-   "opinion": "매수",
-   "author": "이선경",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мқҙм„ кІҪ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "본업 성장에 지배구조 개편 효과까지"
+    "ліём—… м„ұмһҘм—җ м§Җл°°кө¬мЎ° к°ңнҺё нҡЁкіјк№Ңм§Җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654603",
    "move": "신규"
@@ -479,15 +525,15 @@
   {
    "idx": 654602,
    "date": "2026-11-27",
-   "title": "종근당(185750) 실적 공백기, R&D 모멘텀에 주목",
-   "name": "종근당",
+   "title": "мў…к·јлӢ№(185750) мӢӨм Ғ кіөл°ұкё°, R&D лӘЁл©ҳн…Җм—җ мЈјлӘ©",
+   "name": "мў…к·јлӢ№",
    "code": "185750",
    "target": 73000,
-   "opinion": "매수",
-   "author": "이선경",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мқҙм„ кІҪ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "실적 공백기, R&D 모멘텀에 주목"
+    "мӢӨм Ғ кіөл°ұкё°, R&D лӘЁл©ҳн…Җм—җ мЈјлӘ©"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654602",
    "move": "신규"
@@ -495,15 +541,15 @@
   {
    "idx": 654601,
    "date": "2026-11-27",
-   "title": "한미약품(128940) 기술이전으로 증명한 R&D 경쟁력",
-   "name": "한미약품",
+   "title": "н•ңлҜём•Ҫн’Ҳ(128940) кё°мҲ мқҙм „мңјлЎң мҰқлӘ…н•ң R&D кІҪмҹҒл Ҙ",
+   "name": "н•ңлҜём•Ҫн’Ҳ",
    "code": "128940",
    "target": 630000,
-   "opinion": "매수",
-   "author": "이선경",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мқҙм„ кІҪ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "기술이전으로 증명한 R&D 경쟁력"
+    "кё°мҲ мқҙм „мңјлЎң мҰқлӘ…н•ң R&D кІҪмҹҒл Ҙ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654601",
    "move": "신규"
@@ -511,15 +557,15 @@
   {
    "idx": 654600,
    "date": "2026-11-27",
-   "title": "대원제약(003220) 4분기 회복, R&D 모멘텀 주목",
-   "name": "대원제약",
+   "title": "лҢҖмӣҗм ңм•Ҫ(003220) 4л¶„кё° нҡҢліө, R&D лӘЁл©ҳн…Җ мЈјлӘ©",
+   "name": "лҢҖмӣҗм ңм•Ҫ",
    "code": "003220",
    "target": 11000,
-   "opinion": "매수",
-   "author": "이선경",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "мқҙм„ кІҪ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "4분기 회복, R&D 모멘텀 주목"
+    "4л¶„кё° нҡҢліө, R&D лӘЁл©ҳн…Җ мЈјлӘ©"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654600",
    "move": "신규"
@@ -527,15 +573,15 @@
   {
    "idx": 654599,
    "date": "2026-11-27",
-   "title": "영원무역(111770) 좋지 않은 여건, 그럼에도 실적 방어력은 우수",
-   "name": "영원무역",
+   "title": "мҳҒмӣҗл¬ҙм—ӯ(111770) мўӢм§Җ м•ҠмқҖ м—¬кұҙ, к·ёлҹјм—җлҸ„ мӢӨм Ғ л°©м–ҙл ҘмқҖ мҡ°мҲҳ",
+   "name": "мҳҒмӣҗл¬ҙм—ӯ",
    "code": "111770",
    "target": 90000,
-   "opinion": "매수",
-   "author": "형권훈",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "нҳ•к¶ҢнӣҲ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "좋지 않은 여건, 그럼에도 실적 방어력은 우수"
+    "мўӢм§Җ м•ҠмқҖ м—¬кұҙ, к·ёлҹјм—җлҸ„ мӢӨм Ғ л°©м–ҙл ҘмқҖ мҡ°мҲҳ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654599",
    "move": "신규"
@@ -543,15 +589,15 @@
   {
    "idx": 654598,
    "date": "2026-11-27",
-   "title": "LG씨엔에스(064400) 본업의 안정성 + AI의 확장성",
-   "name": "LG씨엔에스",
+   "title": "LGм”Ём—”м—җмҠӨ(064400) ліём—…мқҳ м•Ҳм •м„ұ + AIмқҳ нҷ•мһҘм„ұ",
+   "name": "LGм”Ём—”м—җмҠӨ",
    "code": "064400",
    "target": 91000,
-   "opinion": "매수",
-   "author": "남효지",
-   "broker": "SK증권",
+   "opinion": "л§ӨмҲҳ",
+   "author": "лӮЁнҡЁм§Җ",
+   "broker": "SKмҰқк¶Ң",
    "points": [
-    "본업의 안정성 + AI의 확장성"
+    "ліём—…мқҳ м•Ҳм •м„ұ + AIмқҳ нҷ•мһҘм„ұ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654598",
    "move": "신규"
@@ -559,15 +605,15 @@
   {
    "idx": 654597,
    "date": "2026-11-27",
-   "title": "티씨케이(064760) 쌓이는 수주, 비어가는 재고",
-   "name": "티씨케이",
+   "title": "нӢ°м”ЁмјҖмқҙ(064760) мҢ“мқҙлҠ” мҲҳмЈј, л№„м–ҙк°ҖлҠ” мһ¬кі",
+   "name": "нӢ°м”ЁмјҖмқҙ",
    "code": "064760",
    "target": 310000,
    "opinion": "Buy",
-   "author": "백길현, 임석민",
-   "broker": "유안타증권",
+   "author": "л°ұкёёнҳ„, мһ„м„қлҜј",
+   "broker": "мң м•ҲнғҖмҰқк¶Ң",
    "points": [
-    "쌓이는 수주, 비어가는 재고"
+    "мҢ“мқҙлҠ” мҲҳмЈј, л№„м–ҙк°ҖлҠ” мһ¬кі"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654597",
    "move": "신규"
@@ -575,53 +621,47 @@
   {
    "idx": 654590,
    "date": "2026-11-27",
-   "title": "에이피알(278470) 브랜드501 인수, 적기에 더해진 성장동력",
-   "name": "에이피알",
+   "title": "м—җмқҙн”јм•Ң(278470) лёҢлһңл“ң501 мқёмҲҳ, м Ғкё°м—җ лҚ”н•ҙм§„ м„ұмһҘлҸҷл Ҙ",
+   "name": "м—җмқҙн”јм•Ң",
    "code": "278470",
    "target": 480000,
    "opinion": "Buy",
-   "author": "박신애, 김건우",
-   "broker": "메리츠증권",
+   "author": "л°•мӢ м• , к№Җкұҙмҡ°",
+   "broker": "л©”лҰ¬мё мҰқк¶Ң",
    "points": [
-    "브랜드501 인수, 적기에 더해진 성장동력"
+    "лёҢлһңл“ң501 мқёмҲҳ, м Ғкё°м—җ лҚ”н•ҙм§„ м„ұмһҘлҸҷл Ҙ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654590",
-   "prev": 450000,
-   "prev_date": "2026-11-02",
-   "chg": 6.7,
-   "move": "상향"
+   "move": "신규"
   },
   {
    "idx": 654587,
    "date": "2026-11-27",
-   "title": "해성디에스(195870) CEO IR Day 후기: 걱정말아요 기판",
-   "name": "해성디에스",
+   "title": "н•ҙм„ұл””м—җмҠӨ(195870) CEO IR Day нӣ„кё°: кұұм •л§җм•„мҡ” кё°нҢҗ",
+   "name": "н•ҙм„ұл””м—җмҠӨ",
    "code": "195870",
    "target": 70000,
    "opinion": "Buy",
-   "author": "양승수",
-   "broker": "메리츠증권",
+   "author": "м–‘мҠ№мҲҳ",
+   "broker": "л©”лҰ¬мё мҰқк¶Ң",
    "points": [
-    "CEO IR Day 후기: 걱정말아요 기판"
+    "CEO IR Day нӣ„кё°: кұұм •л§җм•„мҡ” кё°нҢҗ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654587",
-   "prev": 70000,
-   "prev_date": "2026-10-30",
-   "chg": 0.0,
-   "move": "유지"
+   "move": "신규"
   },
   {
    "idx": 654581,
    "date": "2026-11-26",
-   "title": "원익QnC(074600) 부족한 CAPA, PER 6배",
-   "name": "원익QnC",
+   "title": "мӣҗмқөQnC(074600) л¶ҖмЎұн•ң CAPA, PER 6л°°",
+   "name": "мӣҗмқөQnC",
    "code": "074600",
    "target": 40000,
    "opinion": "Buy",
-   "author": "백길현, 임석민",
-   "broker": "유안타증권",
+   "author": "л°ұкёёнҳ„, мһ„м„қлҜј",
+   "broker": "мң м•ҲнғҖмҰқк¶Ң",
    "points": [
-    "부족한 CAPA, PER 6배"
+    "л¶ҖмЎұн•ң CAPA, PER 6л°°"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654581",
    "move": "신규"
@@ -629,15 +669,15 @@
   {
    "idx": 654580,
    "date": "2026-11-26",
-   "title": "디어유(376300) 하방은 닫히고, 옵션은 열렸다",
-   "name": "디어유",
+   "title": "л””м–ҙмң (376300) н•ҳл°©мқҖ лӢ«нһҲкі , мҳөм…ҳмқҖ м—ҙл ёлӢӨ",
+   "name": "л””м–ҙмң",
    "code": "376300",
    "target": 30000,
    "opinion": "Buy",
-   "author": "이환욱",
-   "broker": "유안타증권",
+   "author": "мқҙнҷҳмҡұ",
+   "broker": "мң м•ҲнғҖмҰқк¶Ң",
    "points": [
-    "하방은 닫히고, 옵션은 열렸다"
+    "н•ҳл°©мқҖ лӢ«нһҲкі , мҳөм…ҳмқҖ м—ҙл ёлӢӨ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654580",
    "move": "신규"
@@ -645,15 +685,15 @@
   {
    "idx": 654579,
    "date": "2026-11-26",
-   "title": "한화솔루션(009830) 2027년 실적 소폭 개선 vs 현금흐름 부족",
-   "name": "한화솔루션",
+   "title": "н•ңнҷ”мҶ”лЈЁм…ҳ(009830) 2027л…„ мӢӨм Ғ мҶҢнҸӯ к°ңм„ vs нҳ„кёҲнқҗлҰ„ л¶ҖмЎұ",
+   "name": "н•ңнҷ”мҶ”лЈЁм…ҳ",
    "code": "009830",
    "target": 21000,
    "opinion": "Hold",
-   "author": "황규원, 서석준",
-   "broker": "유안타증권",
+   "author": "нҷ©к·ңмӣҗ, м„ңм„қмӨҖ",
+   "broker": "мң м•ҲнғҖмҰқк¶Ң",
    "points": [
-    "2027년 실적 소폭 개선 vs 현금흐름 부족"
+    "2027л…„ мӢӨм Ғ мҶҢнҸӯ к°ңм„ vs нҳ„кёҲнқҗлҰ„ л¶ҖмЎұ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654579",
    "move": "신규"
@@ -661,15 +701,15 @@
   {
    "idx": 654578,
    "date": "2026-11-26",
-   "title": "SKC(011790) 2027년 영업 흑전 vs 2가지 숙제!",
+   "title": "SKC(011790) 2027л…„ мҳҒм—… нқ‘м „ vs 2к°Җм§Җ мҲҷм ң!",
    "name": "SKC",
    "code": "011790",
    "target": 71000,
    "opinion": "Hold",
-   "author": "황규원, 서석준",
-   "broker": "유안타증권",
+   "author": "нҷ©к·ңмӣҗ, м„ңм„қмӨҖ",
+   "broker": "мң м•ҲнғҖмҰқк¶Ң",
    "points": [
-    "2027년 영업 흑전 vs 2가지 숙제!"
+    "2027л…„ мҳҒм—… нқ‘м „ vs 2к°Җм§Җ мҲҷм ң!"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654578",
    "move": "신규"
@@ -677,34 +717,31 @@
   {
    "idx": 654565,
    "date": "2026-11-26",
-   "title": "스튜디오드래곤(253450) 이제부터 진검승부",
-   "name": "스튜디오드래곤",
+   "title": "мҠӨнҠңл””мҳӨл“ңлһҳкіӨ(253450) мқҙм ңл¶Җн„° м§„кІҖмҠ№л¶Җ",
+   "name": "мҠӨнҠңл””мҳӨл“ңлһҳкіӨ",
    "code": "253450",
    "target": 45000,
    "opinion": "Buy",
-   "author": "김회재",
-   "broker": "대신증권",
+   "author": "к№ҖнҡҢмһ¬",
+   "broker": "лҢҖмӢ мҰқк¶Ң",
    "points": [
-    "이제부터 진검승부"
+    "мқҙм ңл¶Җн„° м§„кІҖмҠ№л¶Җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654565",
-   "prev": 35000,
-   "prev_date": "2026-11-06",
-   "chg": 28.6,
-   "move": "상향"
+   "move": "신규"
   },
   {
    "idx": 654564,
    "date": "2026-11-26",
-   "title": "CJ ENM(035760) 시그널이 왔다",
+   "title": "CJ ENM(035760) мӢңк·ёл„җмқҙ мҷ”лӢӨ",
    "name": "CJ ENM",
    "code": "035760",
    "target": null,
    "opinion": "Buy",
-   "author": "김회재",
-   "broker": "대신증권",
+   "author": "к№ҖнҡҢмһ¬",
+   "broker": "лҢҖмӢ мҰқк¶Ң",
    "points": [
-    "시그널이 왔다"
+    "мӢңк·ёл„җмқҙ мҷ”лӢӨ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654564",
    "move": "없음"
@@ -712,15 +749,15 @@
   {
    "idx": 654563,
    "date": "2026-11-26",
-   "title": "CJ(001040) 성장의 청구서, 인바운드 수요가 하단을 지지",
+   "title": "CJ(001040) м„ұмһҘмқҳ мІӯкө¬м„ң, мқёл°”мҡҙл“ң мҲҳмҡ”к°Җ н•ҳлӢЁмқ„ м§Җм§Җ",
    "name": "CJ",
    "code": "001040",
    "target": 132000,
    "opinion": "Buy",
-   "author": "이경연,이채리",
-   "broker": "대신증권",
+   "author": "мқҙкІҪм—°,мқҙмұ„лҰ¬",
+   "broker": "лҢҖмӢ мҰқк¶Ң",
    "points": [
-    "성장의 청구서, 인바운드 수요가 하단을 지지"
+    "м„ұмһҘмқҳ мІӯкө¬м„ң, мқёл°”мҡҙл“ң мҲҳмҡ”к°Җ н•ҳлӢЁмқ„ м§Җм§Җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654563",
    "move": "신규"

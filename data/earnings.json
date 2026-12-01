@@ -1,8 +1,125 @@
 {
- "updated": "2026-12-01 09:10",
+ "updated": "2026-12-01 18:20",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261201800869",
+   "rcept_dt": "20261201",
+   "corp_name": "롯데관광개발",
+   "stock_code": "032350",
+   "corp_cls": "Y",
+   "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261201800606",
+   "rcept_dt": "20261201",
+   "corp_name": "KG모빌리티",
+   "stock_code": "003620",
+   "corp_cls": "Y",
+   "report_nm": "영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261201800598",
+   "rcept_dt": "20261201",
+   "corp_name": "현대자동차",
+   "stock_code": "005380",
+   "corp_cls": "Y",
+   "report_nm": "영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261201800588",
+   "rcept_dt": "20261201",
+   "corp_name": "기아",
+   "stock_code": "000270",
+   "corp_cls": "Y",
+   "report_nm": "영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261201000423",
+   "rcept_dt": "20261201",
+   "corp_name": "대진첨단소재",
+   "stock_code": "393970",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000350",
+   "rcept_dt": "20261201",
+   "corp_name": "에이프로젠바이오로직스",
+   "stock_code": "003060",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000348",
+   "rcept_dt": "20261201",
+   "corp_name": "에이프로젠바이오로직스",
+   "stock_code": "003060",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]사업보고서 (2024.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000342",
+   "rcept_dt": "20261201",
+   "corp_name": "에이프로젠바이오로직스",
+   "stock_code": "003060",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]사업보고서 (2023.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000337",
+   "rcept_dt": "20261201",
+   "corp_name": "에이프로젠바이오로직스",
+   "stock_code": "003060",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]사업보고서 (2022.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000290",
+   "rcept_dt": "20261201",
+   "corp_name": "큐로셀",
+   "stock_code": "372320",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000254",
+   "rcept_dt": "20261201",
+   "corp_name": "SFA넥셀",
+   "stock_code": "222080",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000236",
+   "rcept_dt": "20261201",
+   "corp_name": "헝셩그룹",
+   "stock_code": "900270",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261201000055",
+   "rcept_dt": "20261201",
+   "corp_name": "대진첨단소재",
+   "stock_code": "393970",
+   "corp_cls": "K",
+   "report_nm": "분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261130001779",
    "rcept_dt": "20261130",
@@ -3485,126 +3602,28 @@
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001767",
-   "rcept_dt": "20261116",
-   "corp_name": "신도기연",
-   "stock_code": "290520",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001766",
-   "rcept_dt": "20261116",
-   "corp_name": "우신시스템",
-   "stock_code": "017370",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001765",
-   "rcept_dt": "20261116",
-   "corp_name": "AK홀딩스",
-   "stock_code": "006840",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001762",
-   "rcept_dt": "20261116",
-   "corp_name": "인디에프",
-   "stock_code": "014990",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001761",
-   "rcept_dt": "20261116",
-   "corp_name": "대원",
-   "stock_code": "007680",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001760",
-   "rcept_dt": "20261116",
-   "corp_name": "대성하이텍",
-   "stock_code": "129920",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001759",
-   "rcept_dt": "20261116",
-   "corp_name": "성호전자",
-   "stock_code": "043260",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001758",
-   "rcept_dt": "20261116",
-   "corp_name": "영원무역",
-   "stock_code": "111770",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001757",
-   "rcept_dt": "20261116",
-   "corp_name": "YTN",
-   "stock_code": "040300",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001756",
-   "rcept_dt": "20261116",
-   "corp_name": "빅텐츠",
-   "stock_code": "210120",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001755",
-   "rcept_dt": "20261116",
-   "corp_name": "빛과전자",
-   "stock_code": "069540",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001754",
-   "rcept_dt": "20261116",
-   "corp_name": "태경케미컬",
-   "stock_code": "006890",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001752",
-   "rcept_dt": "20261116",
-   "corp_name": "알트",
-   "stock_code": "459550",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
   }
  ],
  "reports": [
+  {
+   "rcept_no": "20261201000055",
+   "rcept_dt": "20261201",
+   "corp_name": "대진첨단소재",
+   "stock_code": "393970",
+   "corp_cls": "K",
+   "report_nm": "분기보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [
+    "적자전환(YoY)"
+   ],
+   "surge": false,
+   "file": null,
+   "funding": null,
+   "op": -1422903008,
+   "op_prev": -560473713,
+   "op_yoy": 1257067848,
+   "sales": 17217554907
+  },
   {
    "rcept_no": "20261130001779",
    "rcept_dt": "20261130",
