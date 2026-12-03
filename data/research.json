@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 22:37",
+ "updated": "2026-12-04 06:55",
  "latest": "2026-12-03",
  "summary": {
   "total": 3,
@@ -876,118 +876,6 @@
    "prev_date": "2026-10-30",
    "chg": 0.0,
    "move": "유지"
-  },
-  {
-   "idx": 654581,
-   "date": "2026-11-26",
-   "title": "мӣҗмқөQnC(074600) л¶ҖмЎұн•ң CAPA, PER 6л°°",
-   "name": "мӣҗмқөQnC",
-   "code": "074600",
-   "target": 40000,
-   "opinion": "Buy",
-   "author": "л°ұкёёнҳ„, мһ„м„қлҜј",
-   "broker": "мң м•ҲнғҖмҰқк¶Ң",
-   "points": [
-    "л¶ҖмЎұн•ң CAPA, PER 6л°°"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654581",
-   "move": "신규"
-  },
-  {
-   "idx": 654580,
-   "date": "2026-11-26",
-   "title": "л””м–ҙмң (376300) н•ҳл°©мқҖ лӢ«нһҲкі , мҳөм…ҳмқҖ м—ҙл ёлӢӨ",
-   "name": "л””м–ҙмң",
-   "code": "376300",
-   "target": 30000,
-   "opinion": "Buy",
-   "author": "мқҙнҷҳмҡұ",
-   "broker": "мң м•ҲнғҖмҰқк¶Ң",
-   "points": [
-    "н•ҳл°©мқҖ лӢ«нһҲкі , мҳөм…ҳмқҖ м—ҙл ёлӢӨ"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654580",
-   "move": "신규"
-  },
-  {
-   "idx": 654579,
-   "date": "2026-11-26",
-   "title": "н•ңнҷ”мҶ”лЈЁм…ҳ(009830) 2027л…„ мӢӨм Ғ мҶҢнҸӯ к°ңм„ vs нҳ„кёҲнқҗлҰ„ л¶ҖмЎұ",
-   "name": "н•ңнҷ”мҶ”лЈЁм…ҳ",
-   "code": "009830",
-   "target": 21000,
-   "opinion": "Hold",
-   "author": "нҷ©к·ңмӣҗ, м„ңм„қмӨҖ",
-   "broker": "мң м•ҲнғҖмҰқк¶Ң",
-   "points": [
-    "2027л…„ мӢӨм Ғ мҶҢнҸӯ к°ңм„ vs нҳ„кёҲнқҗлҰ„ л¶ҖмЎұ"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654579",
-   "move": "신규"
-  },
-  {
-   "idx": 654578,
-   "date": "2026-11-26",
-   "title": "SKC(011790) 2027л…„ мҳҒм—… нқ‘м „ vs 2к°Җм§Җ мҲҷм ң!",
-   "name": "SKC",
-   "code": "011790",
-   "target": 71000,
-   "opinion": "Hold",
-   "author": "нҷ©к·ңмӣҗ, м„ңм„қмӨҖ",
-   "broker": "мң м•ҲнғҖмҰқк¶Ң",
-   "points": [
-    "2027л…„ мҳҒм—… нқ‘м „ vs 2к°Җм§Җ мҲҷм ң!"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654578",
-   "move": "신규"
-  },
-  {
-   "idx": 654565,
-   "date": "2026-11-26",
-   "title": "мҠӨнҠңл””мҳӨл“ңлһҳкіӨ(253450) мқҙм ңл¶Җн„° м§„кІҖмҠ№л¶Җ",
-   "name": "мҠӨнҠңл””мҳӨл“ңлһҳкіӨ",
-   "code": "253450",
-   "target": 45000,
-   "opinion": "Buy",
-   "author": "к№ҖнҡҢмһ¬",
-   "broker": "лҢҖмӢ мҰқк¶Ң",
-   "points": [
-    "мқҙм ңл¶Җн„° м§„кІҖмҠ№л¶Җ"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654565",
-   "move": "신규"
-  },
-  {
-   "idx": 654564,
-   "date": "2026-11-26",
-   "title": "CJ ENM(035760) мӢңк·ёл„җмқҙ мҷ”лӢӨ",
-   "name": "CJ ENM",
-   "code": "035760",
-   "target": null,
-   "opinion": "Buy",
-   "author": "к№ҖнҡҢмһ¬",
-   "broker": "лҢҖмӢ мҰқк¶Ң",
-   "points": [
-    "мӢңк·ёл„җмқҙ мҷ”лӢӨ"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654564",
-   "move": "없음"
-  },
-  {
-   "idx": 654563,
-   "date": "2026-11-26",
-   "title": "CJ(001040) м„ұмһҘмқҳ мІӯкө¬м„ң, мқёл°”мҡҙл“ң мҲҳмҡ”к°Җ н•ҳлӢЁмқ„ м§Җм§Җ",
-   "name": "CJ",
-   "code": "001040",
-   "target": 132000,
-   "opinion": "Buy",
-   "author": "мқҙкІҪм—°,мқҙмұ„лҰ¬",
-   "broker": "лҢҖмӢ мҰқк¶Ң",
-   "points": [
-    "м„ұмһҘмқҳ мІӯкө¬м„ң, мқёл°”мҡҙл“ң мҲҳмҡ”к°Җ н•ҳлӢЁмқ„ м§Җм§Җ"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654563",
-   "move": "신규"
   }
  ],
  "source": "한경 컨센서스 기업 리포트",
