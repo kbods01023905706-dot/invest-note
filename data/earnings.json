@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-03 10:16",
+ "updated": "2026-12-03 18:27",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261203000421",
+   "rcept_dt": "20261203",
+   "corp_name": "케일럼",
+   "stock_code": "258610",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261203000404",
+   "rcept_dt": "20261203",
+   "corp_name": "크라우드웍스",
+   "stock_code": "355390",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261203000400",
+   "rcept_dt": "20261203",
+   "corp_name": "크라우드웍스",
+   "stock_code": "355390",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261203000397",
+   "rcept_dt": "20261203",
+   "corp_name": "크라우드웍스",
+   "stock_code": "355390",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261203000112",
+   "rcept_dt": "20261203",
+   "corp_name": "태웅",
+   "stock_code": "044490",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261202800363",
    "rcept_dt": "20261202",
@@ -3554,51 +3599,6 @@
    "rcept_dt": "20261116",
    "corp_name": "KISCO홀딩스",
    "stock_code": "001940",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001779",
-   "rcept_dt": "20261116",
-   "corp_name": "신흥",
-   "stock_code": "004080",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001778",
-   "rcept_dt": "20261116",
-   "corp_name": "삼성에스디에스",
-   "stock_code": "018260",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001777",
-   "rcept_dt": "20261116",
-   "corp_name": "스톰테크",
-   "stock_code": "352090",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001776",
-   "rcept_dt": "20261116",
-   "corp_name": "페니트리움바이오",
-   "stock_code": "187660",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001775",
-   "rcept_dt": "20261116",
-   "corp_name": "신세계",
-   "stock_code": "004170",
    "corp_cls": "Y",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
