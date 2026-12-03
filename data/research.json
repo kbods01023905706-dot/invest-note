@@ -1,12 +1,63 @@
 {
- "updated": "2026-12-02 22:31",
- "latest": "2026-12-02",
+ "updated": "2026-12-03 10:16",
+ "latest": "2026-12-03",
  "summary": {
-  "total": 8,
-  "up": 1,
-  "down": 1
+  "total": 3,
+  "up": 0,
+  "down": 0
  },
  "items": [
+  {
+   "idx": 654745,
+   "date": "2026-12-03",
+   "title": "SK(034730) SK 에코플랜트 완전자회사 편입의 기대효과",
+   "name": "SK",
+   "code": "034730",
+   "target": 800000,
+   "opinion": "매수",
+   "author": "최관순",
+   "broker": "SK증권",
+   "points": [
+    "SK 에코플랜트 완전자회사 편입의 기대효과"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654745",
+   "prev": 800000,
+   "prev_date": "2026-08-31",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654733,
+   "date": "2026-12-03",
+   "title": "한온시스템(018880) ESS/데이터센터 사업 다변화 기대감 반영",
+   "name": "한온시스템",
+   "code": "018880",
+   "target": 5100,
+   "opinion": "Buy",
+   "author": "김성래",
+   "broker": "한화투자증권",
+   "points": [
+    "ESS/데이터센터 사업 다변화 기대감 반영"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654733",
+   "move": "신규"
+  },
+  {
+   "idx": 654728,
+   "date": "2026-12-03",
+   "title": "하이록코리아(013030) 흔들림 없는 이익률 반도체,해양이 이끈다",
+   "name": "하이록코리아",
+   "code": "013030",
+   "target": null,
+   "opinion": "nr",
+   "author": "박장욱",
+   "broker": "대신증권",
+   "points": [
+    "흔들림 없는 이익률 반도체,해양이 이끈다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654728",
+   "move": "없음"
+  },
   {
    "idx": 654718,
    "date": "2026-12-02",
@@ -936,207 +987,6 @@
     "м„ұмһҘмқҳ мІӯкө¬м„ң, мқёл°”мҡҙл“ң мҲҳмҡ”к°Җ н•ҳлӢЁмқ„ м§Җм§Җ"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654563",
-   "move": "신규"
-  },
-  {
-   "idx": 654545,
-   "date": "2026-11-25",
-   "title": "현대모비스(012330) A/S 안정성에 모듈 개선을 더하다",
-   "name": "현대모비스",
-   "code": "012330",
-   "target": 430000,
-   "opinion": "매수",
-   "author": "권순우",
-   "broker": "SK증권",
-   "points": [
-    "A/S 안정성에 모듈 개선을 더하다"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654545",
-   "move": "신규"
-  },
-  {
-   "idx": 654544,
-   "date": "2026-11-25",
-   "title": "기아(000270) 라인업 확대의 성과와 주주환원에 주목",
-   "name": "기아",
-   "code": "000270",
-   "target": 120000,
-   "opinion": "매수",
-   "author": "권순우",
-   "broker": "SK증권",
-   "points": [
-    "라인업 확대의 성과와 주주환원에 주목"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654544",
-   "move": "신규"
-  },
-  {
-   "idx": 654543,
-   "date": "2026-11-25",
-   "title": "현대차(005380) 공급 회복에 신차 사이클이 더해진다",
-   "name": "현대차",
-   "code": "005380",
-   "target": 370000,
-   "opinion": "매수",
-   "author": "권순우",
-   "broker": "SK증권",
-   "points": [
-    "공급 회복에 신차 사이클이 더해진다"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654543",
-   "move": "신규"
-  },
-  {
-   "idx": 654542,
-   "date": "2026-11-25",
-   "title": "호전실업(111110) 팬데믹 이후 가장 비어 있는 의류 창고",
-   "name": "호전실업",
-   "code": "111110",
-   "target": 9500,
-   "opinion": "매수",
-   "author": "나승두",
-   "broker": "SK증권",
-   "points": [
-    "팬데믹 이후 가장 비어 있는 의류 창고"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654542",
-   "move": "신규"
-  },
-  {
-   "idx": 654537,
-   "date": "2026-11-25",
-   "title": "하이브(352820) 저연차의 서구권 수익화가 이익 지속성의 핵심",
-   "name": "하이브",
-   "code": "352820",
-   "target": 290000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "저연차의 서구권 수익화가 이익 지속성의 핵심"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654537",
-   "prev": 290000,
-   "prev_date": "2026-11-04",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654536,
-   "date": "2026-11-25",
-   "title": "에스엠(041510) 2027년 저연차 투어 확대와 MD 성장으로 높은 이익 회복 가시성",
-   "name": "에스엠",
-   "code": "041510",
-   "target": 130000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "2027년 저연차 투어 확대와 MD 성장으로 높은 이익 회복 가시성"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654536",
-   "prev": 110000,
-   "prev_date": "2026-11-05",
-   "chg": 18.2,
-   "move": "상향"
-  },
-  {
-   "idx": 654535,
-   "date": "2026-11-25",
-   "title": "리가켐바이오(141080) 터프해지는 환경 속 돋보일 경쟁력",
-   "name": "리가켐바이오",
-   "code": "141080",
-   "target": 180000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "터프해지는 환경 속 돋보일 경쟁력"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654535",
-   "move": "신규"
-  },
-  {
-   "idx": 654534,
-   "date": "2026-11-25",
-   "title": "SK바이오팜(326030) 성장 가속화, 판매 제품 다변화의 투 트랙 성장",
-   "name": "SK바이오팜",
-   "code": "326030",
-   "target": 150000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "성장 가속화, 판매 제품 다변화의 투 트랙 성장"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654534",
-   "prev": 130000,
-   "prev_date": "2026-09-15",
-   "chg": 15.4,
-   "move": "상향"
-  },
-  {
-   "idx": 654533,
-   "date": "2026-11-25",
-   "title": "녹십자(006280) 무시할 수 없는 알리글로의 잠재력",
-   "name": "녹십자",
-   "code": "006280",
-   "target": 210000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "무시할 수 없는 알리글로의 잠재력"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654533",
-   "move": "신규"
-  },
-  {
-   "idx": 654532,
-   "date": "2026-11-25",
-   "title": "HK이노엔(195940) 시점이 임박한 글로벌 이벤트 주목",
-   "name": "HK이노엔",
-   "code": "195940",
-   "target": 70000,
-   "opinion": "Buy",
-   "author": "리서치센터",
-   "broker": "iM증권",
-   "points": [
-    "시점이 임박한 글로벌 이벤트 주목"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654532",
-   "move": "신규"
-  },
-  {
-   "idx": 654527,
-   "date": "2026-11-25",
-   "title": "와이바이오로직스(338840) 전임상에서 딜 테이블로, 승부는 2027년",
-   "name": "와이바이오로직스",
-   "code": "338840",
-   "target": null,
-   "opinion": "투자의견없음",
-   "author": "김승준,이금민",
-   "broker": "한국IR협의회",
-   "points": [
-    "전임상에서 딜 테이블로, 승부는 2027년"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654527",
-   "move": "없음"
-  },
-  {
-   "idx": 654517,
-   "date": "2026-11-25",
-   "title": "영원무역(111770) 3Q26 Review: 환율이 너무해",
-   "name": "영원무역",
-   "code": "111770",
-   "target": 100000,
-   "opinion": "Buy",
-   "author": "이해니",
-   "broker": "유진투자증권",
-   "points": [
-    "3Q26 Review: 환율이 너무해"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654517",
    "move": "신규"
   }
  ],
