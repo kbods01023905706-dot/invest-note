@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-04 10:29",
+ "updated": "2026-12-04 17:17",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261204000505",
+   "rcept_dt": "20261204",
+   "corp_name": "세화피앤씨",
+   "stock_code": "252500",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261204000462",
+   "rcept_dt": "20261204",
+   "corp_name": "유캐스트",
+   "stock_code": "0175C0",
+   "corp_cls": "K",
+   "report_nm": "분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261203000421",
    "rcept_dt": "20261203",
@@ -3584,27 +3602,26 @@
    "corp_cls": "Y",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001781",
-   "rcept_dt": "20261116",
-   "corp_name": "인텔리빅스",
-   "stock_code": "420610",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001780",
-   "rcept_dt": "20261116",
-   "corp_name": "KISCO홀딩스",
-   "stock_code": "001940",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
   }
  ],
  "reports": [
+  {
+   "rcept_no": "20261204000462",
+   "rcept_dt": "20261204",
+   "corp_name": "유캐스트",
+   "stock_code": "0175C0",
+   "corp_cls": "K",
+   "report_nm": "분기보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [],
+   "surge": false,
+   "file": null,
+   "funding": null,
+   "op": -25440764,
+   "op_prev": null,
+   "op_yoy": -205243789,
+   "sales": 2231195511
+  },
   {
    "rcept_no": "20261201000055",
    "rcept_dt": "20261201",
