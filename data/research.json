@@ -1,12 +1,79 @@
 {
- "updated": "2026-12-04 06:58",
- "latest": "2026-12-03",
+ "updated": "2026-12-04 10:29",
+ "latest": "2026-12-04",
  "summary": {
-  "total": 3,
+  "total": 4,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654760,
+   "date": "2026-12-04",
+   "title": "셀트리온(068270) 이제는 미국 알레르기 시장도 접수",
+   "name": "셀트리온",
+   "code": "068270",
+   "target": 280000,
+   "opinion": "매수",
+   "author": "정이수, 민지윤",
+   "broker": "IBK투자증권",
+   "points": [
+    "이제는 미국 알레르기 시장도 접수"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654760",
+   "prev": 280000,
+   "prev_date": "2026-10-28",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654759,
+   "date": "2026-12-04",
+   "title": "흥국에프엔비(189980) K-디저트 시장을 선도하다",
+   "name": "흥국에프엔비",
+   "code": "189980",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "정수현,박선영",
+   "broker": "한국IR협의회",
+   "points": [
+    "K-디저트 시장을 선도하다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654759",
+   "move": "없음"
+  },
+  {
+   "idx": 654758,
+   "date": "2026-12-04",
+   "title": "제이에스링크(127120) 영구자석의 다음 무대는 로봇",
+   "name": "제이에스링크",
+   "code": "127120",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "김진범",
+   "broker": "상상인증권",
+   "points": [
+    "영구자석의 다음 무대는 로봇"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654758",
+   "move": "없음"
+  },
+  {
+   "idx": 654757,
+   "date": "2026-12-04",
+   "title": "아로마티카(0015N0) [탐방노트] 제품과 채널의 동반 확장",
+   "name": "아로마티카",
+   "code": "0015N0",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "송지연",
+   "broker": "상상인증권",
+   "points": [
+    "[탐방노트] 제품과 채널의 동반 확장"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654757",
+   "move": "없음"
+  },
   {
    "idx": 654745,
    "date": "2026-12-03",
