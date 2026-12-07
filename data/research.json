@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-07 07:00",
- "latest": "2026-12-04",
+ "updated": "2026-12-07 09:03",
+ "latest": "2026-12-07",
  "summary": {
-  "total": 4,
-  "up": 0,
+  "total": 6,
+  "up": 1,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654788,
+   "date": "2026-12-07",
+   "title": "에프에스티(036810) EUV 장비로 문 열고, 펠리클로 레벨업",
+   "name": "에프에스티",
+   "code": "036810",
+   "target": 48000,
+   "opinion": "Buy",
+   "author": "백길현, 임석민",
+   "broker": "유안타증권",
+   "points": [
+    "EUV 장비로 문 열고, 펠리클로 레벨업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654788",
+   "move": "신규"
+  },
+  {
+   "idx": 654787,
+   "date": "2026-12-07",
+   "title": "나인테크(267320) 27년 신규 ESS장비 수주 기대. 신사업으로 성장축 다변화",
+   "name": "나인테크",
+   "code": "267320",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "이나연,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "27년 신규 ESS장비 수주 기대. 신사업으로 성장축 다변화"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654787",
+   "move": "없음"
+  },
+  {
+   "idx": 654786,
+   "date": "2026-12-07",
+   "title": "셀바이오휴먼텍(318160) 소재의 경쟁력, 제조의 성장 잠재력",
+   "name": "셀바이오휴먼텍",
+   "code": "318160",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "박선영,정수현",
+   "broker": "한국IR협의회",
+   "points": [
+    "소재의 경쟁력, 제조의 성장 잠재력"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654786",
+   "move": "없음"
+  },
+  {
+   "idx": 654784,
+   "date": "2026-12-07",
+   "title": "메디포스트(078160) 글로벌 상업화를 향한 순항",
+   "name": "메디포스트",
+   "code": "078160",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "이달미",
+   "broker": "상상인증권",
+   "points": [
+    "글로벌 상업화를 향한 순항"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654784",
+   "move": "없음"
+  },
+  {
+   "idx": 654783,
+   "date": "2026-12-07",
+   "title": "GS건설(006360) GS건설을 사는 첫 번째 이유",
+   "name": "GS건설",
+   "code": "006360",
+   "target": 48000,
+   "opinion": "Buy",
+   "author": "송유림",
+   "broker": "한화투자증권",
+   "points": [
+    "GS건설을 사는 첫 번째 이유"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654783",
+   "prev": 45000,
+   "prev_date": "2026-11-02",
+   "chg": 6.7,
+   "move": "상향"
+  },
+  {
+   "idx": 654779,
+   "date": "2026-12-07",
+   "title": "샘씨엔에스(252990) NAND의 빈자리를 채우고도 남을 DRAM",
+   "name": "샘씨엔에스",
+   "code": "252990",
+   "target": null,
+   "opinion": "Buy",
+   "author": "양승수",
+   "broker": "메리츠증권",
+   "points": [
+    "NAND의 빈자리를 채우고도 남을 DRAM"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654779",
+   "move": "없음"
+  },
   {
    "idx": 654760,
    "date": "2026-12-04",
