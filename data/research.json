@@ -1,12 +1,28 @@
 {
- "updated": "2026-12-07 09:03",
+ "updated": "2026-12-07 17:27",
  "latest": "2026-12-07",
  "summary": {
-  "total": 6,
+  "total": 7,
   "up": 1,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654802,
+   "date": "2026-12-07",
+   "title": "LS(006260) BAAJA 수혜 집합체",
+   "name": "LS",
+   "code": "006260",
+   "target": 300000,
+   "opinion": "Buy",
+   "author": "이상헌",
+   "broker": "iM증권",
+   "points": [
+    "BAAJA 수혜 집합체"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654802",
+   "move": "신규"
+  },
   {
    "idx": 654788,
    "date": "2026-12-07",
