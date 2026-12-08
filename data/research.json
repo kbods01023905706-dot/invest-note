@@ -1,12 +1,66 @@
 {
- "updated": "2026-12-08 07:07",
- "latest": "2026-12-07",
+ "updated": "2026-12-08 09:14",
+ "latest": "2026-12-08",
  "summary": {
-  "total": 7,
+  "total": 3,
   "up": 1,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654815,
+   "date": "2026-12-08",
+   "title": "포스코인터내셔널(047050) 인니팜, 꾸준히 벌고 더 커진다",
+   "name": "포스코인터내셔널",
+   "code": "047050",
+   "target": 112000,
+   "opinion": "Buy",
+   "author": "손현정, 김고은",
+   "broker": "유안타증권",
+   "points": [
+    "인니팜, 꾸준히 벌고 더 커진다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654815",
+   "prev": 112000,
+   "prev_date": "2026-11-03",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654811,
+   "date": "2026-12-08",
+   "title": "LG에너지솔루션(373220) LG에너지솔루션, 30일 안 전체 재개가 주가 변수",
+   "name": "LG에너지솔루션",
+   "code": "373220",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "박세연",
+   "broker": "한화투자증권",
+   "points": [
+    "LG에너지솔루션, 30일 안 전체 재개가 주가 변수"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654811",
+   "move": "없음"
+  },
+  {
+   "idx": 654809,
+   "date": "2026-12-08",
+   "title": "삼성에스디에스(018260) 보안 테마의 찐 수혜주",
+   "name": "삼성에스디에스",
+   "code": "018260",
+   "target": 320000,
+   "opinion": "Buy",
+   "author": "이효진,김수민",
+   "broker": "메리츠증권",
+   "points": [
+    "보안 테마의 찐 수혜주"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654809",
+   "prev": 250000,
+   "prev_date": "2026-10-30",
+   "chg": 28.0,
+   "move": "상향"
+  },
   {
    "idx": 654802,
    "date": "2026-12-07",
