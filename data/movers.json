@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 21:29",
+ "updated": "2026-12-09 06:59",
  "up": [
   {
    "code": "067920",
@@ -92,33 +92,6 @@
    "marcap_jo": 0.12
   },
   {
-   "code": "108860",
-   "name": "셀바스AI",
-   "market": "KOSDAQ",
-   "close": 9380,
-   "pct": 15.09,
-   "amount_eok": 395,
-   "marcap_jo": 0.25
-  },
-  {
-   "code": "159010",
-   "name": "아스플로",
-   "market": "KOSDAQ",
-   "close": 30050,
-   "pct": 14.91,
-   "amount_eok": 99,
-   "marcap_jo": 0.4
-  },
-  {
-   "code": "218410",
-   "name": "RFHIC",
-   "market": "KOSDAQ",
-   "close": 74500,
-   "pct": 14.79,
-   "amount_eok": 712,
-   "marcap_jo": 1.98
-  },
-  {
    "code": "004020",
    "name": "현대제철",
    "market": "KOSPI",
@@ -126,199 +99,99 @@
    "pct": 14.39,
    "amount_eok": 531,
    "marcap_jo": 4.3
-  },
-  {
-   "code": "003030",
-   "name": "세아제강지주",
-   "market": "KOSPI",
-   "close": 131200,
-   "pct": 12.81,
-   "amount_eok": 68,
-   "marcap_jo": 0.54
   }
  ],
- "down": [
-  {
-   "code": "087010",
-   "name": "펩트론",
-   "market": "KOSDAQ",
-   "close": 74600,
-   "pct": -12.13,
-   "amount_eok": 960,
-   "marcap_jo": 1.74
-  },
-  {
-   "code": "115440",
-   "name": "우리넷",
-   "market": "KOSDAQ",
-   "close": 10740,
-   "pct": -11.17,
-   "amount_eok": 62,
-   "marcap_jo": 0.12
-  },
-  {
-   "code": "203650",
-   "name": "드림시큐리티",
-   "market": "KOSDAQ",
-   "close": 3385,
-   "pct": -10.8,
-   "amount_eok": 378,
-   "marcap_jo": 0.34
-  },
-  {
-   "code": "005430",
-   "name": "한국공항",
-   "market": "KOSPI",
-   "close": 96500,
-   "pct": -9.81,
-   "amount_eok": 51,
-   "marcap_jo": 0.31
-  },
-  {
-   "code": "115500",
-   "name": "케이씨에스",
-   "market": "KOSDAQ",
-   "close": 15000,
-   "pct": -8.87,
-   "amount_eok": 178,
-   "marcap_jo": 0.18
-  },
-  {
-   "code": "006120",
-   "name": "SK디스커버리",
-   "market": "KOSPI",
-   "close": 55800,
-   "pct": -8.52,
-   "amount_eok": 85,
-   "marcap_jo": 0.97
-  },
-  {
-   "code": "180640",
-   "name": "한진칼",
-   "market": "KOSPI",
-   "close": 195900,
-   "pct": -8.24,
-   "amount_eok": 889,
-   "marcap_jo": 13.08
-  },
-  {
-   "code": "008930",
-   "name": "한미사이언스",
-   "market": "KOSPI",
-   "close": 53100,
-   "pct": -7.65,
-   "amount_eok": 156,
-   "marcap_jo": 3.61
-  },
-  {
-   "code": "253450",
-   "name": "스튜디오드래곤",
-   "market": "KOSDAQ",
-   "close": 28450,
-   "pct": -7.33,
-   "amount_eok": 98,
-   "marcap_jo": 0.86
-  },
-  {
-   "code": "456010",
-   "name": "아이씨티케이",
-   "market": "KOSDAQ",
-   "close": 36650,
-   "pct": -7.22,
-   "amount_eok": 683,
-   "marcap_jo": 0.54
-  }
- ],
+ "down": [],
  "amount": [
   {
-   "code": "000660",
-   "name": "SK하이닉스",
+   "code": "000020",
+   "name": "동화약품",
    "market": "KOSPI",
-   "close": 1261000,
-   "pct": 2.19,
-   "amount_eok": 39788,
-   "marcap_jo": 891.27
+   "close": 5230,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.15
   },
   {
-   "code": "005930",
-   "name": "삼성전자",
+   "code": "000040",
+   "name": "다이나맥",
    "market": "KOSPI",
-   "close": 186200,
-   "pct": 0.38,
-   "amount_eok": 21161,
-   "marcap_jo": 1088.58
+   "close": 1340,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.03
   },
   {
-   "code": "009150",
-   "name": "삼성전기",
+   "code": "000050",
+   "name": "경방",
    "market": "KOSPI",
-   "close": 964000,
-   "pct": 0.52,
-   "amount_eok": 6805,
-   "marcap_jo": 72.0
+   "close": 8190,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.22
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
+   "code": "000070",
+   "name": "삼양홀딩스",
    "market": "KOSPI",
-   "close": 154800,
-   "pct": 0.52,
-   "amount_eok": 4845,
-   "marcap_jo": 124.21
+   "close": 59800,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.46
   },
   {
-   "code": "402340",
-   "name": "SK스퀘어",
+   "code": "000080",
+   "name": "하이트진로",
    "market": "KOSPI",
-   "close": 766000,
-   "pct": -0.13,
-   "amount_eok": 3712,
-   "marcap_jo": 101.05
+   "close": 16780,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 1.18
   },
   {
-   "code": "053300",
-   "name": "한국정보인증",
-   "market": "KOSDAQ",
-   "close": 11030,
-   "pct": 0.82,
-   "amount_eok": 3686,
-   "marcap_jo": 0.44
-  },
-  {
-   "code": "443670",
-   "name": "에스피소프트",
-   "market": "KOSDAQ",
-   "close": 9980,
-   "pct": 29.95,
-   "amount_eok": 3408,
-   "marcap_jo": 0.24
-  },
-  {
-   "code": "263860",
-   "name": "지니언스",
-   "market": "KOSDAQ",
-   "close": 67500,
-   "pct": -4.53,
-   "amount_eok": 3167,
-   "marcap_jo": 0.61
-  },
-  {
-   "code": "471800",
-   "name": "에이엘로봇",
-   "market": "KOSDAQ",
-   "close": 17380,
-   "pct": 22.65,
-   "amount_eok": 2975,
-   "marcap_jo": 0.21
-  },
-  {
-   "code": "018260",
-   "name": "삼성에스디에스",
+   "code": "000087",
+   "name": "하이트진로2우B",
    "market": "KOSPI",
-   "close": 280500,
-   "pct": 7.06,
-   "amount_eok": 2629,
-   "marcap_jo": 21.7
+   "close": 12170,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.01
+  },
+  {
+   "code": "000100",
+   "name": "유한양행",
+   "market": "KOSPI",
+   "close": 78900,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 5.81
+  },
+  {
+   "code": "000105",
+   "name": "유한양행우",
+   "market": "KOSPI",
+   "close": 66200,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.08
+  },
+  {
+   "code": "000120",
+   "name": "CJ대한통운",
+   "market": "KOSPI",
+   "close": 74100,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 1.69
+  },
+  {
+   "code": "000140",
+   "name": "하이트진로홀딩스",
+   "market": "KOSPI",
+   "close": 7840,
+   "pct": 0.0,
+   "amount_eok": 0,
+   "marcap_jo": 0.18
   }
  ],
  "breadth": {
