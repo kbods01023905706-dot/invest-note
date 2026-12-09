@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 17:52",
+ "updated": "2026-12-09 19:34",
  "up": [
   {
    "code": "004310",
@@ -7,137 +7,146 @@
    "market": "KOSPI",
    "close": 8380,
    "pct": 29.92,
-   "amount_eok": 1679,
+   "amount_eok": 1680,
    "marcap_jo": 0.27
   },
   {
    "code": "212560",
    "name": "네오오토",
    "market": "KOSDAQ",
-   "close": 12010,
-   "pct": 27.77,
-   "amount_eok": 180,
+   "close": 12200,
+   "pct": 29.79,
+   "amount_eok": 190,
    "marcap_jo": 0.16
-  },
-  {
-   "code": "488280",
-   "name": "에스투더블유",
-   "market": "KOSDAQ",
-   "close": 16220,
-   "pct": 26.72,
-   "amount_eok": 1004,
-   "marcap_jo": 0.18
   },
   {
    "code": "010280",
    "name": "아이티센엔텍",
    "market": "KOSDAQ",
-   "close": 9030,
-   "pct": 26.47,
-   "amount_eok": 207,
+   "close": 9190,
+   "pct": 28.71,
+   "amount_eok": 212,
    "marcap_jo": 0.12
   },
   {
    "code": "264850",
    "name": "이랜시스",
    "market": "KOSDAQ",
-   "close": 7160,
-   "pct": 26.28,
-   "amount_eok": 1180,
+   "close": 7270,
+   "pct": 28.22,
+   "amount_eok": 1266,
    "marcap_jo": 0.22
+  },
+  {
+   "code": "488280",
+   "name": "에스투더블유",
+   "market": "KOSDAQ",
+   "close": 16000,
+   "pct": 25.0,
+   "amount_eok": 1027,
+   "marcap_jo": 0.17
   },
   {
    "code": "471800",
    "name": "에이엘로봇",
    "market": "KOSDAQ",
-   "close": 20600,
-   "pct": 19.14,
-   "amount_eok": 4155,
+   "close": 20300,
+   "pct": 17.41,
+   "amount_eok": 4186,
    "marcap_jo": 0.25
-  },
-  {
-   "code": "0039P0",
-   "name": "매드업",
-   "market": "KOSDAQ",
-   "close": 10810,
-   "pct": 16.11,
-   "amount_eok": 702,
-   "marcap_jo": 0.2
-  },
-  {
-   "code": "211270",
-   "name": "AP위성",
-   "market": "KOSDAQ",
-   "close": 11120,
-   "pct": 15.47,
-   "amount_eok": 285,
-   "marcap_jo": 0.17
   },
   {
    "code": "053080",
    "name": "케이엔솔",
    "market": "KOSDAQ",
-   "close": 9040,
-   "pct": 14.29,
-   "amount_eok": 173,
+   "close": 9250,
+   "pct": 16.94,
+   "amount_eok": 181,
    "marcap_jo": 0.12
+  },
+  {
+   "code": "0039P0",
+   "name": "매드업",
+   "market": "KOSDAQ",
+   "close": 10850,
+   "pct": 16.54,
+   "amount_eok": 707,
+   "marcap_jo": 0.2
   },
   {
    "code": "475400",
    "name": "씨메스로보틱스",
    "market": "KOSDAQ",
-   "close": 23650,
-   "pct": 11.82,
-   "amount_eok": 120,
+   "close": 23900,
+   "pct": 13.0,
+   "amount_eok": 122,
    "marcap_jo": 0.28
   },
   {
    "code": "101170",
    "name": "우림피티에스",
    "market": "KOSDAQ",
-   "close": 9900,
-   "pct": 11.86,
-   "amount_eok": 72,
+   "close": 9990,
+   "pct": 12.88,
+   "amount_eok": 75,
    "marcap_jo": 0.13
+  },
+  {
+   "code": "211270",
+   "name": "AP위성",
+   "market": "KOSDAQ",
+   "close": 10680,
+   "pct": 10.9,
+   "amount_eok": 379,
+   "marcap_jo": 0.16
   },
   {
    "code": "008930",
    "name": "한미사이언스",
    "market": "KOSPI",
-   "close": 58400,
-   "pct": 10.19,
-   "amount_eok": 109,
+   "close": 58500,
+   "pct": 10.38,
+   "amount_eok": 111,
    "marcap_jo": 3.97
+  },
+  {
+   "code": "190510",
+   "name": "나무가",
+   "market": "KOSDAQ",
+   "close": 19880,
+   "pct": 9.53,
+   "amount_eok": 327,
+   "marcap_jo": 0.28
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "market": "KOSPI",
-   "close": 377000,
-   "pct": 9.28,
-   "amount_eok": 2685,
-   "marcap_jo": 33.86
+   "close": 377500,
+   "pct": 9.42,
+   "amount_eok": 2698,
+   "marcap_jo": 33.91
   },
   {
    "code": "437730",
    "name": "삼현",
    "market": "KOSDAQ",
-   "close": 66800,
-   "pct": 9.33,
-   "amount_eok": 1078,
-   "marcap_jo": 2.16
-  },
-  {
-   "code": "396470",
-   "name": "워트",
-   "market": "KOSDAQ",
-   "close": 6480,
-   "pct": 8.54,
-   "amount_eok": 422,
-   "marcap_jo": 0.1
+   "close": 66300,
+   "pct": 8.51,
+   "amount_eok": 1093,
+   "marcap_jo": 2.15
   }
  ],
  "down": [
+  {
+   "code": "347850",
+   "name": "디앤디파마텍",
+   "market": "KOSDAQ",
+   "close": 33700,
+   "pct": -15.54,
+   "amount_eok": 774,
+   "marcap_jo": 1.55
+  },
   {
    "code": "348370",
    "name": "엔켐",
@@ -146,15 +155,6 @@
    "pct": -14.72,
    "amount_eok": 114,
    "marcap_jo": 0.15
-  },
-  {
-   "code": "347850",
-   "name": "디앤디파마텍",
-   "market": "KOSDAQ",
-   "close": 34350,
-   "pct": -13.91,
-   "amount_eok": 700,
-   "marcap_jo": 1.58
   },
   {
    "code": "356680",
@@ -184,6 +184,15 @@
    "marcap_jo": 0.48
   },
   {
+   "code": "073490",
+   "name": "LIG아큐버",
+   "market": "KOSDAQ",
+   "close": 40200,
+   "pct": -9.76,
+   "amount_eok": 146,
+   "marcap_jo": 0.31
+  },
+  {
    "code": "053300",
    "name": "한국정보인증",
    "market": "KOSDAQ",
@@ -193,13 +202,13 @@
    "marcap_jo": 0.4
   },
   {
-   "code": "073490",
-   "name": "LIG아큐버",
+   "code": "087010",
+   "name": "펩트론",
    "market": "KOSDAQ",
-   "close": 40650,
-   "pct": -8.75,
-   "amount_eok": 141,
-   "marcap_jo": 0.31
+   "close": 69100,
+   "pct": -8.84,
+   "amount_eok": 245,
+   "marcap_jo": 1.61
   },
   {
    "code": "032500",
@@ -207,26 +216,17 @@
    "market": "KOSDAQ",
    "close": 21950,
    "pct": -8.73,
-   "amount_eok": 131,
+   "amount_eok": 132,
    "marcap_jo": 0.93
   },
   {
-   "code": "087010",
-   "name": "펩트론",
+   "code": "138080",
+   "name": "오이솔루션",
    "market": "KOSDAQ",
-   "close": 69300,
-   "pct": -8.58,
-   "amount_eok": 240,
-   "marcap_jo": 1.62
-  },
-  {
-   "code": "443670",
-   "name": "에스피소프트",
-   "market": "KOSDAQ",
-   "close": 9230,
-   "pct": -7.52,
-   "amount_eok": 834,
-   "marcap_jo": 0.22
+   "close": 25000,
+   "pct": -7.58,
+   "amount_eok": 63,
+   "marcap_jo": 0.31
   }
  ],
  "amount": [
@@ -234,73 +234,73 @@
    "code": "000660",
    "name": "SK하이닉스",
    "market": "KOSPI",
-   "close": 1232000,
-   "pct": -2.99,
-   "amount_eok": 25558,
-   "marcap_jo": 870.78
+   "close": 1227000,
+   "pct": -3.39,
+   "amount_eok": 26001,
+   "marcap_jo": 867.24
   },
   {
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "close": 182300,
-   "pct": -2.51,
-   "amount_eok": 20591,
-   "marcap_jo": 1065.78
+   "close": 181900,
+   "pct": -2.73,
+   "amount_eok": 20822,
+   "marcap_jo": 1063.44
   },
   {
    "code": "471800",
    "name": "에이엘로봇",
    "market": "KOSDAQ",
-   "close": 20600,
-   "pct": 19.14,
-   "amount_eok": 4155,
+   "close": 20300,
+   "pct": 17.41,
+   "amount_eok": 4186,
    "marcap_jo": 0.25
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "market": "KOSPI",
-   "close": 944000,
-   "pct": -2.48,
-   "amount_eok": 3494,
-   "marcap_jo": 70.51
+   "close": 942000,
+   "pct": -2.69,
+   "amount_eok": 3592,
+   "marcap_jo": 70.36
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "market": "KOSPI",
-   "close": 738000,
-   "pct": -4.16,
-   "amount_eok": 3492,
-   "marcap_jo": 97.36
+   "close": 734000,
+   "pct": -4.68,
+   "amount_eok": 3519,
+   "marcap_jo": 96.83
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "market": "KOSPI",
-   "close": 151400,
-   "pct": -2.01,
-   "amount_eok": 3053,
-   "marcap_jo": 121.48
+   "close": 151500,
+   "pct": -1.94,
+   "amount_eok": 3107,
+   "marcap_jo": 121.56
   },
   {
    "code": "263860",
    "name": "지니언스",
    "market": "KOSDAQ",
-   "close": 66900,
-   "pct": 1.36,
-   "amount_eok": 3044,
-   "marcap_jo": 0.61
+   "close": 66200,
+   "pct": 0.3,
+   "amount_eok": 3087,
+   "marcap_jo": 0.6
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "market": "KOSPI",
-   "close": 377000,
-   "pct": 9.28,
-   "amount_eok": 2685,
-   "marcap_jo": 33.86
+   "close": 377500,
+   "pct": 9.42,
+   "amount_eok": 2698,
+   "marcap_jo": 33.91
   },
   {
    "code": "064400",
@@ -308,17 +308,17 @@
    "market": "KOSPI",
    "close": 91200,
    "pct": 1.45,
-   "amount_eok": 2380,
+   "amount_eok": 2415,
    "marcap_jo": 8.84
   },
   {
    "code": "0035S0",
    "name": "빅웨이브로보틱스",
    "market": "KOSDAQ",
-   "close": 25800,
-   "pct": 4.88,
-   "amount_eok": 2289,
-   "marcap_jo": 0.27
+   "close": 25600,
+   "pct": 4.07,
+   "amount_eok": 2311,
+   "marcap_jo": 0.26
   }
  ],
  "breadth": {
@@ -331,17 +331,17 @@
  "flows": {
   "KOSPI": {
    "date": "2026-12-09",
-   "개인": 3427,
-   "외국인": -9211,
-   "기관": -3709,
+   "개인": 3473,
+   "외국인": -9370,
+   "기관": -3596,
    "기타법인": 9494
   },
   "KOSDAQ": {
    "date": "2026-12-09",
-   "개인": 662,
-   "외국인": -1281,
-   "기관": 792,
-   "기타법인": -174
+   "개인": 658,
+   "외국인": -1276,
+   "기관": 795,
+   "기타법인": -177
   }
  },
  "source": "다음 금융(finance.daum.net) 공개 시세"
