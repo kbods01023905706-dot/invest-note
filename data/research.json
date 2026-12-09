@@ -1,12 +1,143 @@
 {
- "updated": "2026-12-09 07:01",
- "latest": "2026-12-08",
+ "updated": "2026-12-09 09:20",
+ "latest": "2026-12-09",
  "summary": {
-  "total": 3,
-  "up": 1,
+  "total": 8,
+  "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654845,
+   "date": "2026-12-09",
+   "title": "인터플렉스(051370) 전방 산업의 한계",
+   "name": "인터플렉스",
+   "code": "051370",
+   "target": 8000,
+   "opinion": "매수",
+   "author": "김운호",
+   "broker": "IBK투자증권",
+   "points": [
+    "전방 산업의 한계"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654845",
+   "move": "신규"
+  },
+  {
+   "idx": 654843,
+   "date": "2026-12-09",
+   "title": "저스템(417840) 수율을 높이는 습도제어 기술의 진화",
+   "name": "저스템",
+   "code": "417840",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "박성순,김지은",
+   "broker": "한국IR협의회",
+   "points": [
+    "수율을 높이는 습도제어 기술의 진화"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654843",
+   "move": "없음"
+  },
+  {
+   "idx": 654842,
+   "date": "2026-12-09",
+   "title": "세미티에스(0017J0) 반도체 고객과 동반 성장 기대",
+   "name": "세미티에스",
+   "code": "0017J0",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "백종석,김지은",
+   "broker": "한국IR협의회",
+   "points": [
+    "반도체 고객과 동반 성장 기대"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654842",
+   "move": "없음"
+  },
+  {
+   "idx": 654841,
+   "date": "2026-12-09",
+   "title": "아이패밀리에스씨(114840) ‘롬앤’을 보유한 색조화장품 전문 기업",
+   "name": "아이패밀리에스씨",
+   "code": "114840",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "채윤석,정수현",
+   "broker": "한국IR협의회",
+   "points": [
+    "‘롬앤’을 보유한 색조화장품 전문 기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654841",
+   "move": "없음"
+  },
+  {
+   "idx": 654840,
+   "date": "2026-12-09",
+   "title": "송우인포텍(0203K0) 지방재정 회복과 AI 관제 전환의 수혜",
+   "name": "송우인포텍",
+   "code": "0203K0",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "권지승,이나연",
+   "broker": "한국IR협의회",
+   "points": [
+    "지방재정 회복과 AI 관제 전환의 수혜"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654840",
+   "move": "없음"
+  },
+  {
+   "idx": 654837,
+   "date": "2026-12-09",
+   "title": "LG씨엔에스(064400) 2027년 성장 동력의 다변화",
+   "name": "LG씨엔에스",
+   "code": "064400",
+   "target": 110000,
+   "opinion": "Buy",
+   "author": "김소혜",
+   "broker": "한화투자증권",
+   "points": [
+    "2027년 성장 동력의 다변화"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654837",
+   "move": "신규"
+  },
+  {
+   "idx": 654827,
+   "date": "2026-12-09",
+   "title": "삼성에스디에스(018260) 보안 테마의 찐 수혜주",
+   "name": "삼성에스디에스",
+   "code": "018260",
+   "target": 320000,
+   "opinion": "Buy",
+   "author": "이효진,김수민",
+   "broker": "메리츠증권",
+   "points": [
+    "보안 테마의 찐 수혜주"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654827",
+   "prev": 320000,
+   "prev_date": "2026-12-08",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654824,
+   "date": "2026-12-09",
+   "title": "전진건설로봇(079900) 콥데이 後記: 국내, 북미 회복 및 호주 성장 기대",
+   "name": "전진건설로봇",
+   "code": "079900",
+   "target": 48000,
+   "opinion": "Buy",
+   "author": "박종선",
+   "broker": "유진투자증권",
+   "points": [
+    "콥데이 後記: 국내, 북미 회복 및 호주 성장 기대"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654824",
+   "move": "신규"
+  },
   {
    "idx": 654815,
    "date": "2026-12-08",
