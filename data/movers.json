@@ -1,8 +1,348 @@
 {
- "updated": "2026-12-10 22:01",
- "error": "movers 수집 실패",
+ "updated": "2026-12-11 06:54",
+ "up": [
+  {
+   "code": "126640",
+   "name": "화신정공",
+   "market": "KOSDAQ",
+   "close": 3450,
+   "pct": 29.94,
+   "amount_eok": 237,
+   "marcap_jo": 0.12
+  },
+  {
+   "code": "289080",
+   "name": "SV인베스트먼트",
+   "market": "KOSDAQ",
+   "close": 2940,
+   "pct": 27.27,
+   "amount_eok": 220,
+   "marcap_jo": 0.18
+  },
+  {
+   "code": "437730",
+   "name": "삼현",
+   "market": "KOSDAQ",
+   "close": 83000,
+   "pct": 24.25,
+   "amount_eok": 3752,
+   "marcap_jo": 2.69
+  },
+  {
+   "code": "125490",
+   "name": "한라캐스트",
+   "market": "KOSDAQ",
+   "close": 15060,
+   "pct": 23.54,
+   "amount_eok": 2165,
+   "marcap_jo": 0.55
+  },
+  {
+   "code": "010280",
+   "name": "아이티센엔텍",
+   "market": "KOSDAQ",
+   "close": 10880,
+   "pct": 21.43,
+   "amount_eok": 406,
+   "marcap_jo": 0.14
+  },
+  {
+   "code": "403850",
+   "name": "더핑크퐁컴퍼니",
+   "market": "KOSDAQ",
+   "close": 13110,
+   "pct": 20.05,
+   "amount_eok": 84,
+   "marcap_jo": 0.18
+  },
+  {
+   "code": "448900",
+   "name": "한국피아이엠",
+   "market": "KOSDAQ",
+   "close": 69800,
+   "pct": 19.11,
+   "amount_eok": 954,
+   "marcap_jo": 0.42
+  },
+  {
+   "code": "212560",
+   "name": "네오오토",
+   "market": "KOSDAQ",
+   "close": 13990,
+   "pct": 17.27,
+   "amount_eok": 351,
+   "marcap_jo": 0.19
+  },
+  {
+   "code": "0039P0",
+   "name": "매드업",
+   "market": "KOSDAQ",
+   "close": 12670,
+   "pct": 16.88,
+   "amount_eok": 992,
+   "marcap_jo": 0.24
+  },
+  {
+   "code": "127120",
+   "name": "제이에스링크",
+   "market": "KOSDAQ",
+   "close": 23350,
+   "pct": 16.17,
+   "amount_eok": 659,
+   "marcap_jo": 0.88
+  },
+  {
+   "code": "179880",
+   "name": "멜콘",
+   "market": "KOSDAQ",
+   "close": 10300,
+   "pct": 15.34,
+   "amount_eok": 147,
+   "marcap_jo": 0.13
+  },
+  {
+   "code": "0015N0",
+   "name": "아로마티카",
+   "market": "KOSDAQ",
+   "close": 10520,
+   "pct": 15.1,
+   "amount_eok": 62,
+   "marcap_jo": 0.13
+  },
+  {
+   "code": "115440",
+   "name": "우리넷",
+   "market": "KOSDAQ",
+   "close": 12000,
+   "pct": 14.94,
+   "amount_eok": 59,
+   "marcap_jo": 0.13
+  },
+  {
+   "code": "025770",
+   "name": "한국정보통신",
+   "market": "KOSDAQ",
+   "close": 11070,
+   "pct": 14.83,
+   "amount_eok": 1474,
+   "marcap_jo": 0.41
+  },
+  {
+   "code": "340450",
+   "name": "지씨지놈",
+   "market": "KOSDAQ",
+   "close": 11000,
+   "pct": 14.11,
+   "amount_eok": 173,
+   "marcap_jo": 0.26
+  }
+ ],
+ "down": [
+  {
+   "code": "032580",
+   "name": "피델릭스",
+   "market": "KOSDAQ",
+   "close": 5160,
+   "pct": -15.55,
+   "amount_eok": 283,
+   "marcap_jo": 0.17
+  },
+  {
+   "code": "352480",
+   "name": "씨앤씨인터내셔널",
+   "market": "KOSDAQ",
+   "close": 17890,
+   "pct": -13.57,
+   "amount_eok": 64,
+   "marcap_jo": 0.24
+  },
+  {
+   "code": "347850",
+   "name": "디앤디파마텍",
+   "market": "KOSDAQ",
+   "close": 32500,
+   "pct": -13.33,
+   "amount_eok": 1033,
+   "marcap_jo": 1.49
+  },
+  {
+   "code": "194480",
+   "name": "데브시스터즈",
+   "market": "KOSDAQ",
+   "close": 10580,
+   "pct": -9.96,
+   "amount_eok": 84,
+   "marcap_jo": 0.13
+  },
+  {
+   "code": "009420",
+   "name": "한올바이오파마",
+   "market": "KOSPI",
+   "close": 61500,
+   "pct": -8.35,
+   "amount_eok": 296,
+   "marcap_jo": 3.21
+  },
+  {
+   "code": "025900",
+   "name": "동화기업",
+   "market": "KOSDAQ",
+   "close": 4660,
+   "pct": -8.27,
+   "amount_eok": 64,
+   "marcap_jo": 0.24
+  },
+  {
+   "code": "082270",
+   "name": "젬백스",
+   "market": "KOSDAQ",
+   "close": 9920,
+   "pct": -6.94,
+   "amount_eok": 310,
+   "marcap_jo": 0.45
+  },
+  {
+   "code": "012030",
+   "name": "DB",
+   "market": "KOSPI",
+   "close": 2475,
+   "pct": -5.89,
+   "amount_eok": 78,
+   "marcap_jo": 0.5
+  },
+  {
+   "code": "065350",
+   "name": "신성델타테크",
+   "market": "KOSDAQ",
+   "close": 37550,
+   "pct": -5.77,
+   "amount_eok": 217,
+   "marcap_jo": 1.03
+  },
+  {
+   "code": "458870",
+   "name": "씨어스",
+   "market": "KOSDAQ",
+   "close": 17520,
+   "pct": -5.65,
+   "amount_eok": 538,
+   "marcap_jo": 0.67
+  }
+ ],
+ "amount": [
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "close": 186700,
+   "pct": 2.36,
+   "amount_eok": 46875,
+   "marcap_jo": 1091.5
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "close": 1253000,
+   "pct": 1.95,
+   "amount_eok": 41878,
+   "marcap_jo": 885.62
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "market": "KOSPI",
+   "close": 965000,
+   "pct": 1.9,
+   "amount_eok": 7200,
+   "marcap_jo": 72.08
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "market": "KOSPI",
+   "close": 157800,
+   "pct": 4.09,
+   "amount_eok": 5354,
+   "marcap_jo": 126.61
+  },
+  {
+   "code": "010170",
+   "name": "대한광통신",
+   "market": "KOSDAQ",
+   "close": 16770,
+   "pct": 9.11,
+   "amount_eok": 5353,
+   "marcap_jo": 2.61
+  },
+  {
+   "code": "402340",
+   "name": "SK스퀘어",
+   "market": "KOSPI",
+   "close": 740000,
+   "pct": 0.41,
+   "amount_eok": 4814,
+   "marcap_jo": 97.62
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "market": "KOSPI",
+   "close": 473000,
+   "pct": 2.16,
+   "amount_eok": 4471,
+   "marcap_jo": 38.12
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "market": "KOSDAQ",
+   "close": 72400,
+   "pct": 8.22,
+   "amount_eok": 4397,
+   "marcap_jo": 0.66
+  },
+  {
+   "code": "437730",
+   "name": "삼현",
+   "market": "KOSDAQ",
+   "close": 83000,
+   "pct": 24.25,
+   "amount_eok": 3752,
+   "marcap_jo": 2.69
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "close": 297000,
+   "pct": 6.83,
+   "amount_eok": 2839,
+   "marcap_jo": 22.98
+  }
+ ],
+ "breadth": {
+  "up": 1394,
+  "down": 1093,
+  "flat": 169
+ },
+ "filter": "주식만(ETF·ETN 제외), 시가총액 1,000억 원 이상·거래대금 50억 원 이상",
+ "universe": 4325,
  "flows": {
-  "error": "flows 수집 실패"
+  "KOSPI": {
+   "date": "2026-12-10",
+   "개인": -5043,
+   "외국인": -5501,
+   "기관": 1008,
+   "기타법인": 9536
+  },
+  "KOSDAQ": {
+   "date": "2026-12-10",
+   "개인": -662,
+   "외국인": 418,
+   "기관": 408,
+   "기타법인": -164
+  }
  },
  "source": "다음 금융(finance.daum.net) 공개 시세"
 }
