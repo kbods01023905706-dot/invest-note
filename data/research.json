@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-10 09:29",
+ "updated": "2026-12-10 18:01",
  "latest": "2026-12-10",
  "summary": {
-  "total": 4,
+  "total": 7,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654875,
+   "date": "2026-12-10",
+   "title": "로보티즈(108490) 2027년 우즈베키스탄 공장 가동을 기다리며",
+   "name": "로보티즈",
+   "code": "108490",
+   "target": 375000,
+   "opinion": "Buy",
+   "author": "이상수",
+   "broker": "iM증권",
+   "points": [
+    "2027년 우즈베키스탄 공장 가동을 기다리며"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654875",
+   "move": "신규"
+  },
+  {
+   "idx": 654873,
+   "date": "2026-12-10",
+   "title": "에스피지(058610) 레인보우로보틱스향 감속기 공급 업체",
+   "name": "에스피지",
+   "code": "058610",
+   "target": 170000,
+   "opinion": "Buy",
+   "author": "이상수",
+   "broker": "iM증권",
+   "points": [
+    "레인보우로보틱스향 감속기 공급 업체"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654873",
+   "move": "신규"
+  },
+  {
+   "idx": 654872,
+   "date": "2026-12-10",
+   "title": "한국피아이엠(448900) 덱스트러스를 만들기 위해 꼭 필요한 업체",
+   "name": "한국피아이엠",
+   "code": "448900",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "이상수",
+   "broker": "iM증권",
+   "points": [
+    "덱스트러스를 만들기 위해 꼭 필요한 업체"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654872",
+   "move": "신규"
+  },
   {
    "idx": 654869,
    "date": "2026-12-10",

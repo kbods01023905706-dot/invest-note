@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-10 09:29",
+ "updated": "2026-12-10 18:01",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261210800670",
+   "rcept_dt": "20261210",
+   "corp_name": "현대위아",
+   "stock_code": "011210",
+   "corp_cls": "Y",
+   "report_nm": "[첨부정정]연결재무제표기준영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261210800165",
+   "rcept_dt": "20261210",
+   "corp_name": "오리온",
+   "stock_code": "271560",
+   "corp_cls": "Y",
+   "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261210800127",
+   "rcept_dt": "20261210",
+   "corp_name": "한국가스공사",
+   "stock_code": "036460",
+   "corp_cls": "Y",
+   "report_nm": "영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261210000121",
+   "rcept_dt": "20261210",
+   "corp_name": "청담글로벌",
+   "stock_code": "362320",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261209800624",
    "rcept_dt": "20261209",
@@ -3563,42 +3599,6 @@
    "rcept_dt": "20261116",
    "corp_name": "엠젠솔루션",
    "stock_code": "032790",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001802",
-   "rcept_dt": "20261116",
-   "corp_name": "HS화성",
-   "stock_code": "002460",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001800",
-   "rcept_dt": "20261116",
-   "corp_name": "E1",
-   "stock_code": "017940",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001799",
-   "rcept_dt": "20261116",
-   "corp_name": "포톤",
-   "stock_code": "208710",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001796",
-   "rcept_dt": "20261116",
-   "corp_name": "아고스",
-   "stock_code": "175140",
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
