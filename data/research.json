@@ -1,12 +1,76 @@
 {
- "updated": "2026-12-10 06:57",
- "latest": "2026-12-09",
+ "updated": "2026-12-10 09:29",
+ "latest": "2026-12-10",
  "summary": {
-  "total": 8,
+  "total": 4,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654869,
+   "date": "2026-12-10",
+   "title": "바이오플러스(099430) 필러에 콜라겐을 더하다",
+   "name": "바이오플러스",
+   "code": "099430",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "서진경,이금민",
+   "broker": "한국IR협의회",
+   "points": [
+    "필러에 콜라겐을 더하다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654869",
+   "move": "없음"
+  },
+  {
+   "idx": 654868,
+   "date": "2026-12-10",
+   "title": "다날(064260) 스테이블코인으로 모색하는 성장 기회",
+   "name": "다날",
+   "code": "064260",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "김태현,김혜인",
+   "broker": "한국IR협의회",
+   "points": [
+    "스테이블코인으로 모색하는 성장 기회"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654868",
+   "move": "없음"
+  },
+  {
+   "idx": 654867,
+   "date": "2026-12-10",
+   "title": "필에너지(378340) 북미 ESS로 반등 시작, 전고체 시계도 돌아간다",
+   "name": "필에너지",
+   "code": "378340",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "이나연,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "북미 ESS로 반등 시작, 전고체 시계도 돌아간다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654867",
+   "move": "없음"
+  },
+  {
+   "idx": 654862,
+   "date": "2026-12-10",
+   "title": "삼화콘덴서(001820) MLCC 판가인상 시작",
+   "name": "삼화콘덴서",
+   "code": "001820",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "양승수,김지오",
+   "broker": "메리츠증권",
+   "points": [
+    "MLCC 판가인상 시작"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654862",
+   "move": "없음"
+  },
   {
    "idx": 654845,
    "date": "2026-12-09",
