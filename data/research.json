@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 22:04",
+ "updated": "2026-12-11 06:57",
  "latest": "2026-12-10",
  "summary": {
   "total": 7,
@@ -484,57 +484,6 @@
     "[탐방노트] 제품과 채널의 동반 확장"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654757",
-   "move": "없음"
-  },
-  {
-   "idx": 654745,
-   "date": "2026-12-03",
-   "title": "SK(034730) SK 에코플랜트 완전자회사 편입의 기대효과",
-   "name": "SK",
-   "code": "034730",
-   "target": 800000,
-   "opinion": "매수",
-   "author": "최관순",
-   "broker": "SK증권",
-   "points": [
-    "SK 에코플랜트 완전자회사 편입의 기대효과"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654745",
-   "prev": 800000,
-   "prev_date": "2026-08-31",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654733,
-   "date": "2026-12-03",
-   "title": "한온시스템(018880) ESS/데이터센터 사업 다변화 기대감 반영",
-   "name": "한온시스템",
-   "code": "018880",
-   "target": 5100,
-   "opinion": "Buy",
-   "author": "김성래",
-   "broker": "한화투자증권",
-   "points": [
-    "ESS/데이터센터 사업 다변화 기대감 반영"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654733",
-   "move": "신규"
-  },
-  {
-   "idx": 654728,
-   "date": "2026-12-03",
-   "title": "하이록코리아(013030) 흔들림 없는 이익률 반도체,해양이 이끈다",
-   "name": "하이록코리아",
-   "code": "013030",
-   "target": null,
-   "opinion": "nr",
-   "author": "박장욱",
-   "broker": "대신증권",
-   "points": [
-    "흔들림 없는 이익률 반도체,해양이 이끈다"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654728",
    "move": "없음"
   }
  ],
