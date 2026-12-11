@@ -1,12 +1,127 @@
 {
- "updated": "2026-12-11 06:57",
- "latest": "2026-12-10",
+ "updated": "2026-12-11 09:29",
+ "latest": "2026-12-11",
  "summary": {
   "total": 7,
   "up": 0,
-  "down": 0
+  "down": 1
  },
  "items": [
+  {
+   "idx": 654897,
+   "date": "2026-12-11",
+   "title": "현대모비스(012330) 이제는 전동화 회복과 로보틱스 확장이 부각될 시점",
+   "name": "현대모비스",
+   "code": "012330",
+   "target": 382000,
+   "opinion": "Buy",
+   "author": "김성래",
+   "broker": "한화투자증권",
+   "points": [
+    "이제는 전동화 회복과 로보틱스 확장이 부각될 시점"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654897",
+   "prev": 700000,
+   "prev_date": "2026-11-02",
+   "chg": -45.4,
+   "move": "하향"
+  },
+  {
+   "idx": 654891,
+   "date": "2026-12-11",
+   "title": "HK이노엔(195940) 2027년, K-CAB의 전환점",
+   "name": "HK이노엔",
+   "code": "195940",
+   "target": 60000,
+   "opinion": "Buy",
+   "author": "홍가혜,성하원",
+   "broker": "대신증권",
+   "points": [
+    "2027년, K-CAB의 전환점"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654891",
+   "move": "신규"
+  },
+  {
+   "idx": 654890,
+   "date": "2026-12-11",
+   "title": "녹십자(006280) 달라지는 이익의 체질",
+   "name": "녹십자",
+   "code": "006280",
+   "target": 190000,
+   "opinion": "Buy",
+   "author": "홍가혜,상하원",
+   "broker": "대신증권",
+   "points": [
+    "달라지는 이익의 체질"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654890",
+   "move": "신규"
+  },
+  {
+   "idx": 654889,
+   "date": "2026-12-11",
+   "title": "SK바이오팜(326030) XCOPRI의 성공, 다음 성장을 준비",
+   "name": "SK바이오팜",
+   "code": "326030",
+   "target": 130000,
+   "opinion": "Buy",
+   "author": "홍가혜,성하원",
+   "broker": "대신증권",
+   "points": [
+    "XCOPRI의 성공, 다음 성장을 준비"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654889",
+   "move": "신규"
+  },
+  {
+   "idx": 654888,
+   "date": "2026-12-11",
+   "title": "대웅제약(069620) 회복의 조건",
+   "name": "대웅제약",
+   "code": "069620",
+   "target": 140000,
+   "opinion": "Buy",
+   "author": "홍가혜,성하원",
+   "broker": "대신증권",
+   "points": [
+    "회복의 조건"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654888",
+   "move": "신규"
+  },
+  {
+   "idx": 654887,
+   "date": "2026-12-11",
+   "title": "유한양행(000100) 이익 성장에 더해질 신약 모멘텀",
+   "name": "유한양행",
+   "code": "000100",
+   "target": 110000,
+   "opinion": "Buy",
+   "author": "홍가헤,성하원",
+   "broker": "대신증권",
+   "points": [
+    "이익 성장에 더해질 신약 모멘텀"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654887",
+   "move": "신규"
+  },
+  {
+   "idx": 654886,
+   "date": "2026-12-11",
+   "title": "한미약품(128940) 입증된 역량, 신약가치 재평가 기대",
+   "name": "한미약품",
+   "code": "128940",
+   "target": 660000,
+   "opinion": "Buy",
+   "author": "홍가혜,성하원",
+   "broker": "대신증권",
+   "points": [
+    "입증된 역량, 신약가치 재평가 기대"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654886",
+   "move": "신규"
+  },
   {
    "idx": 654875,
    "date": "2026-12-10",
