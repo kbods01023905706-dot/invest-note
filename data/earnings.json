@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-14 09:20",
+ "updated": "2026-12-14 18:22",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261214000347",
+   "rcept_dt": "20261214",
+   "corp_name": "금비",
+   "stock_code": "008870",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261211000639",
    "rcept_dt": "20261211",
@@ -3593,18 +3602,26 @@
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001811",
-   "rcept_dt": "20261116",
-   "corp_name": "소노스퀘어",
-   "stock_code": "007720",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
   }
  ],
  "reports": [
+  {
+   "rcept_no": "20261214000347",
+   "rcept_dt": "20261214",
+   "corp_name": "금비",
+   "stock_code": "008870",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [],
+   "surge": false,
+   "file": null,
+   "funding": null,
+   "op": 40554166,
+   "op_prev": 640286005,
+   "op_yoy": 2735477356,
+   "sales": 65470249215
+  },
   {
    "rcept_no": "20261204000462",
    "rcept_dt": "20261204",

@@ -1,12 +1,31 @@
 {
- "updated": "2026-12-14 09:20",
+ "updated": "2026-12-14 18:23",
  "latest": "2026-12-14",
  "summary": {
-  "total": 6,
+  "total": 7,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654946,
+   "date": "2026-12-14",
+   "title": "한국금융지주(071050) 카디프생명 인수, 소규모 딜로 영향 미미",
+   "name": "한국금융지주",
+   "code": "071050",
+   "target": 230000,
+   "opinion": "Buy",
+   "author": "전배승",
+   "broker": "LS증권",
+   "points": [
+    "카디프생명 인수, 소규모 딜로 영향 미미"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654946",
+   "prev": 230000,
+   "prev_date": "2026-11-06",
+   "chg": 0.0,
+   "move": "유지"
+  },
   {
    "idx": 654932,
    "date": "2026-12-14",
