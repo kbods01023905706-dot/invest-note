@@ -1,12 +1,117 @@
 {
- "updated": "2026-12-15 06:57",
- "latest": "2026-12-14",
+ "updated": "2026-12-15 09:34",
+ "latest": "2026-12-15",
  "summary": {
-  "total": 7,
-  "up": 0,
+  "total": 6,
+  "up": 1,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654971,
+   "date": "2026-12-15",
+   "title": "컴투스(078340) 신작, 스포츠게임 성장이 기대되는 기업",
+   "name": "컴투스",
+   "code": "078340",
+   "target": 51000,
+   "opinion": "Buy",
+   "author": "선유진",
+   "broker": "LS증권",
+   "points": [
+    "신작, 스포츠게임 성장이 기대되는 기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654971",
+   "prev": 46000,
+   "prev_date": "2026-11-16",
+   "chg": 10.9,
+   "move": "상향"
+  },
+  {
+   "idx": 654964,
+   "date": "2026-12-15",
+   "title": "네오오토(212560) 진흙 속의 진주",
+   "name": "네오오토",
+   "code": "212560",
+   "target": 19000,
+   "opinion": "매수",
+   "author": "김혜빈",
+   "broker": "IBK투자증권",
+   "points": [
+    "진흙 속의 진주"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654964",
+   "move": "신규"
+  },
+  {
+   "idx": 654962,
+   "date": "2026-12-15",
+   "title": "KB금융(105560) CET1 자본에 기반한 명확한 자본 배분 원칙",
+   "name": "KB금융",
+   "code": "105560",
+   "target": 205000,
+   "opinion": "Buy",
+   "author": "설용진",
+   "broker": "iM증권",
+   "points": [
+    "CET1 자본에 기반한 명확한 자본 배분 원칙"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654962",
+   "prev": 205000,
+   "prev_date": "2026-11-20",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654961,
+   "date": "2026-12-15",
+   "title": "메리츠금융지주(138040) 원칙에 충실한 회사. 27년 이익 개선에 주목",
+   "name": "메리츠금융지주",
+   "code": "138040",
+   "target": 149000,
+   "opinion": "Buy",
+   "author": "설용진",
+   "broker": "iM증권",
+   "points": [
+    "원칙에 충실한 회사. 27년 이익 개선에 주목"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654961",
+   "prev": 149000,
+   "prev_date": "2026-11-12",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654955,
+   "date": "2026-12-15",
+   "title": "다원넥스뷰(323350) Corp day 후기: 프로브카드 슈퍼사이클의 숨겨진 주역 (Feat. CPO)",
+   "name": "다원넥스뷰",
+   "code": "323350",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "양승수,김지오",
+   "broker": "메리츠증권",
+   "points": [
+    "Corp day 후기: 프로브카드 슈퍼사이클의 숨겨진 주역 (Feat. CPO)"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654955",
+   "move": "없음"
+  },
+  {
+   "idx": 654949,
+   "date": "2026-12-15",
+   "title": "빅웨이브로보틱스(0035S0) 국내 유일 산업용 Physical AI 통합 플랫폼 기업",
+   "name": "빅웨이브로보틱스",
+   "code": "0035S0",
+   "target": null,
+   "opinion": "nr",
+   "author": "박종선",
+   "broker": "유진투자증권",
+   "points": [
+    "국내 유일 산업용 Physical AI 통합 플랫폼 기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654949",
+   "move": "없음"
+  },
   {
    "idx": 654946,
    "date": "2026-12-14",
