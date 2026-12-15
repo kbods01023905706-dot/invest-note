@@ -1,8 +1,224 @@
 {
- "updated": "2026-12-15 09:33",
+ "updated": "2026-12-15 17:51",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261215000484",
+   "rcept_dt": "20261215",
+   "corp_name": "키움증권",
+   "stock_code": "039490",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000482",
+   "rcept_dt": "20261215",
+   "corp_name": "키움증권",
+   "stock_code": "039490",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000390",
+   "rcept_dt": "20261215",
+   "corp_name": "KB스타리츠",
+   "stock_code": "432320",
+   "corp_cls": "Y",
+   "report_nm": "반기보고서 (2026.10)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000326",
+   "rcept_dt": "20261215",
+   "corp_name": "TS트릴리온",
+   "stock_code": "317240",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000282",
+   "rcept_dt": "20261215",
+   "corp_name": "삼지전자",
+   "stock_code": "037460",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000273",
+   "rcept_dt": "20261215",
+   "corp_name": "삼지전자",
+   "stock_code": "037460",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000263",
+   "rcept_dt": "20261215",
+   "corp_name": "삼지전자",
+   "stock_code": "037460",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000254",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000252",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000251",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000250",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000247",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2025.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000246",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2025.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000244",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2025.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000243",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2024.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000242",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2024.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000240",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2024.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000238",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2024.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000236",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2023.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000235",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2023.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000233",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]반기보고서 (2023.06)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000231",
+   "rcept_dt": "20261215",
+   "corp_name": "에스에이엠티",
+   "stock_code": "031330",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2023.03)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000162",
+   "rcept_dt": "20261215",
+   "corp_name": "티에스아이",
+   "stock_code": "277880",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]분기보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261215000156",
+   "rcept_dt": "20261215",
+   "corp_name": "미래에셋글로벌리츠",
+   "stock_code": "396690",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261214000488",
    "rcept_dt": "20261215",
@@ -3384,222 +3600,6 @@
    "corp_name": "S&K글로벌",
    "stock_code": "091340",
    "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001850",
-   "rcept_dt": "20261116",
-   "corp_name": "솔브레인",
-   "stock_code": "357780",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001843",
-   "rcept_dt": "20261116",
-   "corp_name": "대호특수강",
-   "stock_code": "021040",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001842",
-   "rcept_dt": "20261116",
-   "corp_name": "뷰티스킨",
-   "stock_code": "406820",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001839",
-   "rcept_dt": "20261116",
-   "corp_name": "에코프로",
-   "stock_code": "086520",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001838",
-   "rcept_dt": "20261116",
-   "corp_name": "골드앤에스",
-   "stock_code": "035290",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001837",
-   "rcept_dt": "20261116",
-   "corp_name": "코아시아",
-   "stock_code": "045970",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001835",
-   "rcept_dt": "20261116",
-   "corp_name": "상상인",
-   "stock_code": "038540",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001833",
-   "rcept_dt": "20261116",
-   "corp_name": "CG인바이츠",
-   "stock_code": "083790",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001832",
-   "rcept_dt": "20261116",
-   "corp_name": "SIMPAC",
-   "stock_code": "009160",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001830",
-   "rcept_dt": "20261116",
-   "corp_name": "비트플래닛",
-   "stock_code": "049470",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001829",
-   "rcept_dt": "20261116",
-   "corp_name": "노랑풍선",
-   "stock_code": "104620",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001828",
-   "rcept_dt": "20261116",
-   "corp_name": "에코프로비엠",
-   "stock_code": "247540",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001827",
-   "rcept_dt": "20261116",
-   "corp_name": "레이",
-   "stock_code": "228670",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001826",
-   "rcept_dt": "20261116",
-   "corp_name": "SKC",
-   "stock_code": "011790",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001825",
-   "rcept_dt": "20261116",
-   "corp_name": "모아데이타",
-   "stock_code": "288980",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001823",
-   "rcept_dt": "20261116",
-   "corp_name": "이삭엔지니어링",
-   "stock_code": "351330",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001822",
-   "rcept_dt": "20261116",
-   "corp_name": "삼성중공업",
-   "stock_code": "010140",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001821",
-   "rcept_dt": "20261116",
-   "corp_name": "휴온스글로벌",
-   "stock_code": "084110",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001820",
-   "rcept_dt": "20261116",
-   "corp_name": "티엔엔터테인먼트",
-   "stock_code": "131100",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001819",
-   "rcept_dt": "20261116",
-   "corp_name": "더코디",
-   "stock_code": "224060",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001817",
-   "rcept_dt": "20261116",
-   "corp_name": "티앤이코리아",
-   "stock_code": "0053F0",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001816",
-   "rcept_dt": "20261116",
-   "corp_name": "이지케어텍",
-   "stock_code": "099750",
-   "corp_cls": "K",
-   "report_nm": "반기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001815",
-   "rcept_dt": "20261116",
-   "corp_name": "쿠쿠홈시스",
-   "stock_code": "284740",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001814",
-   "rcept_dt": "20261116",
-   "corp_name": "크래프톤",
-   "stock_code": "259960",
-   "corp_cls": "Y",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
   }
