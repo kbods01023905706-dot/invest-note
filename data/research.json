@@ -1,12 +1,98 @@
 {
- "updated": "2026-12-16 07:07",
- "latest": "2026-12-15",
+ "updated": "2026-12-16 09:30",
+ "latest": "2026-12-16",
  "summary": {
-  "total": 6,
-  "up": 1,
+  "total": 5,
+  "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 654985,
+   "date": "2026-12-16",
+   "title": "HD현대일렉트릭(267260) 초고압변압기, 발전기 국내 신공장 투자(공시) + 미국 복합사업장 투자(언론보...",
+   "name": "HD현대일렉트릭",
+   "code": "267260",
+   "target": 750000,
+   "opinion": "Buy",
+   "author": "성종화",
+   "broker": "LS증권",
+   "points": [
+    "초고압변압기, 발전기 국내 신공장 투자(공시) + 미국 복합사업장 투자(언론보도)"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654985",
+   "prev": 750000,
+   "prev_date": "2026-10-28",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 654983,
+   "date": "2026-12-16",
+   "title": "ISC(095340) CPU·ASIC 비중 40%+, 테스트 시장의 구조적 수혜주",
+   "name": "ISC",
+   "code": "095340",
+   "target": 147000,
+   "opinion": "Buy",
+   "author": "백길현, 임석민",
+   "broker": "유안타증권",
+   "points": [
+    "CPU·ASIC 비중 40%+, 테스트 시장의 구조적 수혜주"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654983",
+   "move": "신규"
+  },
+  {
+   "idx": 654980,
+   "date": "2026-12-16",
+   "title": "제닉(123330) 2027년 성장에 대한 준비는 순항 중",
+   "name": "제닉",
+   "code": "123330",
+   "target": null,
+   "opinion": "Not Rated",
+   "author": "송지연",
+   "broker": "상상인증권",
+   "points": [
+    "2027년 성장에 대한 준비는 순항 중"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654980",
+   "move": "없음"
+  },
+  {
+   "idx": 654977,
+   "date": "2026-12-16",
+   "title": "제주항공(089590) 여전한 업사이드",
+   "name": "제주항공",
+   "code": "089590",
+   "target": 15000,
+   "opinion": "Buy",
+   "author": "박수영",
+   "broker": "한화투자증권",
+   "points": [
+    "여전한 업사이드"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654977",
+   "move": "신규"
+  },
+  {
+   "idx": 654975,
+   "date": "2026-12-16",
+   "title": "HK이노엔(195940) 케이캡, 일본 시장 진출 본격화",
+   "name": "HK이노엔",
+   "code": "195940",
+   "target": 60000,
+   "opinion": "Buy",
+   "author": "홍가혜,성하원",
+   "broker": "대신증권",
+   "points": [
+    "케이캡, 일본 시장 진출 본격화"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654975",
+   "prev": 60000,
+   "prev_date": "2026-12-11",
+   "chg": 0.0,
+   "move": "유지"
+  },
   {
    "idx": 654971,
    "date": "2026-12-15",
