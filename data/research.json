@@ -1,12 +1,92 @@
 {
- "updated": "2026-12-18 06:57",
- "latest": "2026-12-17",
+ "updated": "2026-12-18 08:50",
+ "latest": "2026-12-18",
  "summary": {
-  "total": 3,
+  "total": 5,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 655025,
+   "date": "2026-12-18",
+   "title": "SAMG엔터(419530) 티니핑, 국경을 넘는 중",
+   "name": "SAMG엔터",
+   "code": "419530",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "채윤석,정수현",
+   "broker": "한국IR협의회",
+   "points": [
+    "티니핑, 국경을 넘는 중"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655025",
+   "move": "없음"
+  },
+  {
+   "idx": 655024,
+   "date": "2026-12-18",
+   "title": "바이오비쥬(489460) 북미에서 찾은 성장, ECM에서 찾는 기회",
+   "name": "바이오비쥬",
+   "code": "489460",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "조영환,김혜인",
+   "broker": "한국IR협의회",
+   "points": [
+    "북미에서 찾은 성장, ECM에서 찾는 기회"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655024",
+   "move": "없음"
+  },
+  {
+   "idx": 655023,
+   "date": "2026-12-18",
+   "title": "피스피스스튜디오(0117P0) 플라워 마르디의 중국 개화를 기다리며",
+   "name": "피스피스스튜디오",
+   "code": "0117P0",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "서진경,이금민",
+   "broker": "한국IR협의회",
+   "points": [
+    "플라워 마르디의 중국 개화를 기다리며"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655023",
+   "move": "없음"
+  },
+  {
+   "idx": 655022,
+   "date": "2026-12-18",
+   "title": "에스엠씨지(460870) 화장품 유리용기 수요 확대에 자동화 효과 가세",
+   "name": "에스엠씨지",
+   "code": "460870",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "이나연,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "화장품 유리용기 수요 확대에 자동화 효과 가세"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655022",
+   "move": "없음"
+  },
+  {
+   "idx": 655021,
+   "date": "2026-12-18",
+   "title": "트루엔(417790) AI 카메라, 국내를 넘어 글로벌로",
+   "name": "트루엔",
+   "code": "417790",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "박성순,김지은",
+   "broker": "한국IR협의회",
+   "points": [
+    "AI 카메라, 국내를 넘어 글로벌로"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655021",
+   "move": "없음"
+  },
   {
    "idx": 655002,
    "date": "2026-12-17",
