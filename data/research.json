@@ -1,12 +1,139 @@
 {
- "updated": "2026-12-18 08:50",
+ "updated": "2026-12-18 16:50",
  "latest": "2026-12-18",
  "summary": {
-  "total": 5,
-  "up": 0,
-  "down": 0
+  "total": 12,
+  "up": 1,
+  "down": 3
  },
  "items": [
+  {
+   "idx": 655042,
+   "date": "2026-12-18",
+   "title": "SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로",
+   "name": "SK텔레콤",
+   "code": "017670",
+   "target": 107000,
+   "opinion": "매수",
+   "author": "김태현, 고혁진",
+   "broker": "IBK투자증권",
+   "points": [
+    "실적은 쉬어가도 방향은 그대로"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655042",
+   "move": "신규"
+  },
+  {
+   "idx": 655041,
+   "date": "2026-12-18",
+   "title": "삼성전기(009150) 예정된 분기 사상 최대 실적",
+   "name": "삼성전기",
+   "code": "009150",
+   "target": 1900000,
+   "opinion": "매수",
+   "author": "김운호",
+   "broker": "IBK투자증권",
+   "points": [
+    "예정된 분기 사상 최대 실적"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655041",
+   "prev": 1900000,
+   "prev_date": "2026-11-12",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655033,
+   "date": "2026-12-18",
+   "title": "두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!",
+   "name": "두산에너빌리티",
+   "code": "034020",
+   "target": 86000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "가스터빈은 이미 든든하고, 원전이 상방을 연다!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655033",
+   "move": "신규"
+  },
+  {
+   "idx": 655032,
+   "date": "2026-12-18",
+   "title": "IPARK현대산업개발(294870) 마진은 올라왔고, 이제는 매출이 올라올 차례다!",
+   "name": "IPARK현대산업개발",
+   "code": "294870",
+   "target": 36000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "마진은 올라왔고, 이제는 매출이 올라올 차례다!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655032",
+   "prev": 340000,
+   "prev_date": "2026-09-21",
+   "chg": -89.4,
+   "move": "하향"
+  },
+  {
+   "idx": 655031,
+   "date": "2026-12-18",
+   "title": "현대건설(000720) 본업은 회복 중! 원전도 곧 몰려온다!",
+   "name": "현대건설",
+   "code": "000720",
+   "target": 128000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "본업은 회복 중! 원전도 곧 몰려온다!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655031",
+   "prev": 205000,
+   "prev_date": "2026-10-19",
+   "chg": -37.6,
+   "move": "하향"
+  },
+  {
+   "idx": 655030,
+   "date": "2026-12-18",
+   "title": "삼성E&A(028050) 모든 것이 청신호!",
+   "name": "삼성E&A",
+   "code": "028050",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "모든 것이 청신호!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655030",
+   "prev": 77000,
+   "prev_date": "2026-10-23",
+   "chg": 10.4,
+   "move": "상향"
+  },
+  {
+   "idx": 655029,
+   "date": "2026-12-18",
+   "title": "삼성물산(028260) 하이테크가 끌고, 배당이 더한다!",
+   "name": "삼성물산",
+   "code": "028260",
+   "target": 440000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "하이테크가 끌고, 배당이 더한다!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655029",
+   "prev": 510000,
+   "prev_date": "2026-10-29",
+   "chg": -13.7,
+   "move": "하향"
+  },
   {
    "idx": 655025,
    "date": "2026-12-18",
