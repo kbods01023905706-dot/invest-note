@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-18 16:49",
+ "updated": "2026-12-18 18:36",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261218000449",
+   "rcept_dt": "20261218",
+   "corp_name": "한스바이오메드",
+   "stock_code": "042520",
+   "corp_cls": "K",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261218000442",
+   "rcept_dt": "20261218",
+   "corp_name": "유비온",
+   "stock_code": "084440",
+   "corp_cls": "K",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261218000201",
    "rcept_dt": "20261218",
@@ -3584,27 +3602,47 @@
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001870",
-   "rcept_dt": "20261116",
-   "corp_name": "삼성공조",
-   "stock_code": "006660",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001869",
-   "rcept_dt": "20261116",
-   "corp_name": "이수스페셜티케미컬",
-   "stock_code": "457190",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
   }
  ],
  "reports": [
+  {
+   "rcept_no": "20261218000449",
+   "rcept_dt": "20261218",
+   "corp_name": "한스바이오메드",
+   "stock_code": "042520",
+   "corp_cls": "K",
+   "report_nm": "사업보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [
+    "영업이익 +50%↑(YoY)"
+   ],
+   "surge": true,
+   "file": "reports/042520_20261218000449.html",
+   "funding": 0,
+   "op": 4095164845,
+   "op_prev": 4438662638,
+   "op_yoy": 40796559,
+   "sales": 36345572942
+  },
+  {
+   "rcept_no": "20261218000442",
+   "rcept_dt": "20261218",
+   "corp_name": "유비온",
+   "stock_code": "084440",
+   "corp_cls": "K",
+   "report_nm": "사업보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [
+    "적자전환(QoQ)"
+   ],
+   "surge": false,
+   "file": null,
+   "funding": null,
+   "op": -1506301773,
+   "op_prev": 1124930976,
+   "op_yoy": -522759906,
+   "sales": 8257315982
+  },
   {
    "rcept_no": "20261216000460",
    "rcept_dt": "20261216",
