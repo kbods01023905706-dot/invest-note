@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-21 08:58",
- "latest": "2026-12-18",
+ "updated": "2026-12-21 17:09",
+ "latest": "2026-12-21",
  "summary": {
-  "total": 12,
-  "up": 1,
-  "down": 3
+  "total": 6,
+  "up": 0,
+  "down": 0
  },
  "items": [
+  {
+   "idx": 655078,
+   "date": "2026-12-21",
+   "title": "심텍(222800) 업황 및 실적 호조세 지속 중",
+   "name": "심텍",
+   "code": "222800",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "백종석,김지은",
+   "broker": "한국IR협의회",
+   "points": [
+    "업황 및 실적 호조세 지속 중"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655078",
+   "move": "없음"
+  },
+  {
+   "idx": 655074,
+   "date": "2026-12-21",
+   "title": "와이지엔터테인먼트(122870) TME와의 본격적 협업을 통한 IP 모멘텀 확대",
+   "name": "와이지엔터테인먼트",
+   "code": "122870",
+   "target": 60000,
+   "opinion": "Buy",
+   "author": "박수영",
+   "broker": "한화투자증권",
+   "points": [
+    "TME와의 본격적 협업을 통한 IP 모멘텀 확대"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655074",
+   "move": "신규"
+  },
+  {
+   "idx": 655054,
+   "date": "2026-12-21",
+   "title": "현대모비스(012330) 그럼에도 불구 램프 사업부 매각 진행",
+   "name": "현대모비스",
+   "code": "012330",
+   "target": 580000,
+   "opinion": "Buy",
+   "author": "이상수",
+   "broker": "iM증권",
+   "points": [
+    "그럼에도 불구 램프 사업부 매각 진행"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655054",
+   "prev": 580000,
+   "prev_date": "2026-11-27",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655053,
+   "date": "2026-12-21",
+   "title": "SK(034730) 중복상장 우려 해소 및 개정 상법 수혜",
+   "name": "SK",
+   "code": "034730",
+   "target": null,
+   "opinion": "Buy",
+   "author": "이상헌",
+   "broker": "iM증권",
+   "points": [
+    "중복상장 우려 해소 및 개정 상법 수혜"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655053",
+   "move": "없음"
+  },
+  {
+   "idx": 655052,
+   "date": "2026-12-21",
+   "title": "두산에너빌리티(034020) Project Star/Power 등 발주 가시화⇒수주 모멘텀 가속화",
+   "name": "두산에너빌리티",
+   "code": "034020",
+   "target": null,
+   "opinion": "nr",
+   "author": "이상헌",
+   "broker": "iM증권",
+   "points": [
+    "Project Star/Power 등 발주 가시화⇒수주 모멘텀 가속화"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655052",
+   "move": "없음"
+  },
+  {
+   "idx": 655051,
+   "date": "2026-12-21",
+   "title": "비에이치아이(083650) 대미투자 관련 수주 가시성 높아질 듯",
+   "name": "비에이치아이",
+   "code": "083650",
+   "target": null,
+   "opinion": "nr",
+   "author": "이상헌",
+   "broker": "iM증권",
+   "points": [
+    "대미투자 관련 수주 가시성 높아질 듯"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655051",
+   "move": "없음"
+  },
   {
    "idx": 655042,
    "date": "2026-12-18",
