@@ -1,12 +1,130 @@
 {
- "updated": "2026-12-22 07:02",
- "latest": "2026-12-21",
+ "updated": "2026-12-22 13:00",
+ "latest": "2026-12-22",
  "summary": {
-  "total": 6,
-  "up": 0,
+  "total": 7,
+  "up": 1,
   "down": 0
  },
  "items": [
+  {
+   "idx": 655096,
+   "date": "2026-12-22",
+   "title": "LG유플러스(032640) 본업의 안정적 흐름 속 성과급 규모가 변수",
+   "name": "LG유플러스",
+   "code": "032640",
+   "target": 22000,
+   "opinion": "매수",
+   "author": "김태현, 고혁진",
+   "broker": "IBK투자증권",
+   "points": [
+    "본업의 안정적 흐름 속 성과급 규모가 변수"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655096",
+   "prev": 22000,
+   "prev_date": "2026-11-05",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655095,
+   "date": "2026-12-22",
+   "title": "에이엘티(172670) 메모리 컨트롤러가 이끄는 실적 도약",
+   "name": "에이엘티",
+   "code": "172670",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "오정하,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "메모리 컨트롤러가 이끄는 실적 도약"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655095",
+   "move": "없음"
+  },
+  {
+   "idx": 655092,
+   "date": "2026-12-22",
+   "title": "LIG디펜스앤에어로스페이스(079550) 단기·중장기 모두 비중 확대에 매력적인 시점",
+   "name": "LIG디펜스앤에어로스페이스",
+   "code": "079550",
+   "target": 720000,
+   "opinion": "Buy",
+   "author": "채운샘",
+   "broker": "한화투자증권",
+   "points": [
+    "단기·중장기 모두 비중 확대에 매력적인 시점"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655092",
+   "prev": 670000,
+   "prev_date": "2026-11-09",
+   "chg": 7.5,
+   "move": "상향"
+  },
+  {
+   "idx": 655087,
+   "date": "2026-12-22",
+   "title": "알멕(354320) 궤도 진입 준비 완료",
+   "name": "알멕",
+   "code": "354320",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "강민아",
+   "broker": "대신증권",
+   "points": [
+    "궤도 진입 준비 완료"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655087",
+   "move": "신규"
+  },
+  {
+   "idx": 655086,
+   "date": "2026-12-22",
+   "title": "포스코인터내셔널(047050) 수확의 해",
+   "name": "포스코인터내셔널",
+   "code": "047050",
+   "target": 80000,
+   "opinion": "Buy",
+   "author": "강민아",
+   "broker": "대신증권",
+   "points": [
+    "수확의 해"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655086",
+   "move": "신규"
+  },
+  {
+   "idx": 655085,
+   "date": "2026-12-22",
+   "title": "고려아연(010130) 트럼프가 샤라웃한 주식",
+   "name": "고려아연",
+   "code": "010130",
+   "target": 1200000,
+   "opinion": "Buy",
+   "author": "강민아",
+   "broker": "대신증권",
+   "points": [
+    "트럼프가 샤라웃한 주식"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655085",
+   "move": "신규"
+  },
+  {
+   "idx": 655083,
+   "date": "2026-12-22",
+   "title": "코스모로보틱스(439960) 미국 진출이 기대되는 영·유아용 재활로봇 전문기업",
+   "name": "코스모로보틱스",
+   "code": "439960",
+   "target": null,
+   "opinion": "nr",
+   "author": "박종선",
+   "broker": "유진투자증권",
+   "points": [
+    "미국 진출이 기대되는 영·유아용 재활로봇 전문기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655083",
+   "move": "없음"
+  },
   {
    "idx": 655078,
    "date": "2026-12-21",
