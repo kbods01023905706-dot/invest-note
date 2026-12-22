@@ -1,8 +1,89 @@
 {
- "updated": "2026-12-22 13:00",
+ "updated": "2026-12-22 23:41",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261222000662",
+   "rcept_dt": "20261222",
+   "corp_name": "마스턴프리미어리츠",
+   "stock_code": "357430",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000639",
+   "rcept_dt": "20261222",
+   "corp_name": "한화리츠",
+   "stock_code": "451800",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.10)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000507",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2021.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000496",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2020.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000485",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2019.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000472",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2018.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000462",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2017.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000440",
+   "rcept_dt": "20261222",
+   "corp_name": "덱스터",
+   "stock_code": "206560",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2016.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261222000431",
+   "rcept_dt": "20261222",
+   "corp_name": "방림",
+   "stock_code": "003610",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261221000373",
    "rcept_dt": "20261221",
@@ -3521,90 +3602,29 @@
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001893",
-   "rcept_dt": "20261116",
-   "corp_name": "코오롱",
-   "stock_code": "002020",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001891",
-   "rcept_dt": "20261116",
-   "corp_name": "경보제약",
-   "stock_code": "214390",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001889",
-   "rcept_dt": "20261116",
-   "corp_name": "F&F",
-   "stock_code": "383220",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001887",
-   "rcept_dt": "20261116",
-   "corp_name": "하나에어로",
-   "stock_code": "271160",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001886",
-   "rcept_dt": "20261116",
-   "corp_name": "KB오토시스",
-   "stock_code": "024120",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001883",
-   "rcept_dt": "20261116",
-   "corp_name": "다우데이타",
-   "stock_code": "032190",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001881",
-   "rcept_dt": "20261116",
-   "corp_name": "에이에스텍",
-   "stock_code": "453860",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001879",
-   "rcept_dt": "20261116",
-   "corp_name": "유진기업",
-   "stock_code": "023410",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001877",
-   "rcept_dt": "20261116",
-   "corp_name": "STX그린로지스",
-   "stock_code": "465770",
-   "corp_cls": "Y",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
   }
  ],
  "reports": [
+  {
+   "rcept_no": "20261222000431",
+   "rcept_dt": "20261222",
+   "corp_name": "방림",
+   "stock_code": "003610",
+   "corp_cls": "Y",
+   "report_nm": "사업보고서 (2026.09)",
+   "period": "2026년 3분기",
+   "flags": [
+    "흑자전환(QoQ)",
+    "영업이익 +50%↑(YoY)"
+   ],
+   "surge": true,
+   "file": "reports/003610_20261222000431.html",
+   "funding": 0,
+   "op": 1582071060,
+   "op_prev": -894746527,
+   "op_yoy": 1011550296,
+   "sales": 31527782273
+  },
   {
    "rcept_no": "20261218000449",
    "rcept_dt": "20261218",
