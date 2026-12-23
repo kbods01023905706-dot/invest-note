@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-23 07:00",
- "latest": "2026-12-22",
+ "updated": "2026-12-23 12:24",
+ "latest": "2026-12-23",
  "summary": {
-  "total": 7,
-  "up": 1,
+  "total": 6,
+  "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 655123,
+   "date": "2026-12-23",
+   "title": "LG(003550) 안정적인 주주환원 재원 확보",
+   "name": "LG",
+   "code": "003550",
+   "target": 126000,
+   "opinion": "Buy",
+   "author": "이승웅, 김고은",
+   "broker": "유안타증권",
+   "points": [
+    "안정적인 주주환원 재원 확보"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655123",
+   "move": "신규"
+  },
+  {
+   "idx": 655116,
+   "date": "2026-12-23",
+   "title": "LG생활건강(051900) 2027년 사업 재편 및 수익성 정상화의 시기",
+   "name": "LG생활건강",
+   "code": "051900",
+   "target": 270000,
+   "opinion": "Trading Buy",
+   "author": "조경진",
+   "broker": "IBK투자증권",
+   "points": [
+    "2027년 사업 재편 및 수익성 정상화의 시기"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655116",
+   "move": "신규"
+  },
+  {
+   "idx": 655115,
+   "date": "2026-12-23",
+   "title": "삼성전자(005930) 목표주가를 건드릴 변수는 없다",
+   "name": "삼성전자",
+   "code": "005930",
+   "target": 350000,
+   "opinion": "매수",
+   "author": "김운호",
+   "broker": "IBK투자증권",
+   "points": [
+    "목표주가를 건드릴 변수는 없다"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655115",
+   "prev": 350000,
+   "prev_date": "2026-10-30",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655114,
+   "date": "2026-12-23",
+   "title": "에스티팜(237690) 수주성장과 증설효과 실적 가시화가 재평가의 핵심",
+   "name": "에스티팜",
+   "code": "237690",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "박선영,정수현",
+   "broker": "한국IR협의회",
+   "points": [
+    "수주성장과 증설효과 실적 가시화가 재평가의 핵심"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655114",
+   "move": "없음"
+  },
+  {
+   "idx": 655109,
+   "date": "2026-12-23",
+   "title": "SK텔레콤(017670) AIDC를 위한 실탄은 충분",
+   "name": "SK텔레콤",
+   "code": "017670",
+   "target": null,
+   "opinion": "Buy",
+   "author": "김회재",
+   "broker": "대신증권",
+   "points": [
+    "AIDC를 위한 실탄은 충분"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655109",
+   "move": "없음"
+  },
+  {
+   "idx": 655105,
+   "date": "2026-12-23",
+   "title": "삼성중공업(010140) FLNG와 환헤지는 방어, FDC는 공격 카드",
+   "name": "삼성중공업",
+   "code": "010140",
+   "target": null,
+   "opinion": "Buy",
+   "author": "양승윤",
+   "broker": "유진투자증권",
+   "points": [
+    "FLNG와 환헤지는 방어, FDC는 공격 카드"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655105",
+   "move": "없음"
+  },
   {
    "idx": 655096,
    "date": "2026-12-22",

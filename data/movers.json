@@ -1,8 +1,348 @@
 {
- "updated": "2026-12-23 06:57",
- "error": "movers 수집 실패",
+ "updated": "2026-12-23 12:23",
+ "up": [
+  {
+   "code": "0159M0",
+   "name": "엠디에스코리아",
+   "market": "KOSDAQ",
+   "close": 14840,
+   "pct": 29.04,
+   "amount_eok": 5114,
+   "marcap_jo": 0.11
+  },
+  {
+   "code": "229640",
+   "name": "LS에코에너지",
+   "market": "KOSPI",
+   "close": 48350,
+   "pct": 22.1,
+   "amount_eok": 540,
+   "marcap_jo": 1.48
+  },
+  {
+   "code": "480200",
+   "name": "인터엑스",
+   "market": "KOSDAQ",
+   "close": 11000,
+   "pct": 21.41,
+   "amount_eok": 1691,
+   "marcap_jo": 0.15
+  },
+  {
+   "code": "046120",
+   "name": "오르비텍",
+   "market": "KOSDAQ",
+   "close": 5110,
+   "pct": 18.15,
+   "amount_eok": 367,
+   "marcap_jo": 0.17
+  },
+  {
+   "code": "0091L0",
+   "name": "엔키화이트햇",
+   "market": "KOSDAQ",
+   "close": 99850,
+   "pct": 16.92,
+   "amount_eok": 6012,
+   "marcap_jo": 1.06
+  },
+  {
+   "code": "0015G0",
+   "name": "그린광학",
+   "market": "KOSDAQ",
+   "close": 12960,
+   "pct": 16.23,
+   "amount_eok": 206,
+   "marcap_jo": 0.15
+  },
+  {
+   "code": "038500",
+   "name": "삼표시멘트",
+   "market": "KOSDAQ",
+   "close": 6780,
+   "pct": 15.5,
+   "amount_eok": 682,
+   "marcap_jo": 0.73
+  },
+  {
+   "code": "114190",
+   "name": "강원에너지",
+   "market": "KOSDAQ",
+   "close": 7870,
+   "pct": 11.79,
+   "amount_eok": 58,
+   "marcap_jo": 0.21
+  },
+  {
+   "code": "127120",
+   "name": "제이에스링크",
+   "market": "KOSDAQ",
+   "close": 24450,
+   "pct": 10.88,
+   "amount_eok": 171,
+   "marcap_jo": 0.92
+  },
+  {
+   "code": "052690",
+   "name": "한전기술",
+   "market": "KOSPI",
+   "close": 83600,
+   "pct": 9.71,
+   "amount_eok": 387,
+   "marcap_jo": 3.2
+  },
+  {
+   "code": "013580",
+   "name": "계룡건설",
+   "market": "KOSPI",
+   "close": 29300,
+   "pct": 9.12,
+   "amount_eok": 252,
+   "marcap_jo": 0.26
+  },
+  {
+   "code": "140410",
+   "name": "메지온",
+   "market": "KOSDAQ",
+   "close": 72500,
+   "pct": 9.02,
+   "amount_eok": 187,
+   "marcap_jo": 2.24
+  },
+  {
+   "code": "285490",
+   "name": "노바텍",
+   "market": "KOSDAQ",
+   "close": 14050,
+   "pct": 8.83,
+   "amount_eok": 86,
+   "marcap_jo": 0.15
+  },
+  {
+   "code": "004560",
+   "name": "현대비앤지스틸",
+   "market": "KOSPI",
+   "close": 12200,
+   "pct": 7.49,
+   "amount_eok": 67,
+   "marcap_jo": 0.18
+  },
+  {
+   "code": "010130",
+   "name": "고려아연",
+   "market": "KOSPI",
+   "close": 1052000,
+   "pct": 7.35,
+   "amount_eok": 321,
+   "marcap_jo": 21.96
+  }
+ ],
+ "down": [
+  {
+   "code": "393890",
+   "name": "더블유씨피",
+   "market": "KOSDAQ",
+   "close": 4585,
+   "pct": -25.08,
+   "amount_eok": 52,
+   "marcap_jo": 0.16
+  },
+  {
+   "code": "491000",
+   "name": "리브스메드",
+   "market": "KOSDAQ",
+   "close": 30900,
+   "pct": -24.91,
+   "amount_eok": 724,
+   "marcap_jo": 0.78
+  },
+  {
+   "code": "051630",
+   "name": "진양화학",
+   "market": "KOSPI",
+   "close": 6690,
+   "pct": -21.11,
+   "amount_eok": 83,
+   "marcap_jo": 0.14
+  },
+  {
+   "code": "261780",
+   "name": "아리바이오랩",
+   "market": "KOSDAQ",
+   "close": 4290,
+   "pct": -15.38,
+   "amount_eok": 198,
+   "marcap_jo": 0.12
+  },
+  {
+   "code": "003780",
+   "name": "진양산업",
+   "market": "KOSPI",
+   "close": 8170,
+   "pct": -14.09,
+   "amount_eok": 51,
+   "marcap_jo": 0.11
+  },
+  {
+   "code": "053580",
+   "name": "웹케시",
+   "market": "KOSDAQ",
+   "close": 8840,
+   "pct": -12.3,
+   "amount_eok": 89,
+   "marcap_jo": 0.11
+  },
+  {
+   "code": "356680",
+   "name": "엑스게이트",
+   "market": "KOSDAQ",
+   "close": 29950,
+   "pct": -11.91,
+   "amount_eok": 1704,
+   "marcap_jo": 0.85
+  },
+  {
+   "code": "456010",
+   "name": "아이씨티케이",
+   "market": "KOSDAQ",
+   "close": 35000,
+   "pct": -11.5,
+   "amount_eok": 878,
+   "marcap_jo": 0.52
+  },
+  {
+   "code": "038290",
+   "name": "마크로젠",
+   "market": "KOSDAQ",
+   "close": 19320,
+   "pct": -10.76,
+   "amount_eok": 146,
+   "marcap_jo": 0.21
+  },
+  {
+   "code": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "close": 30500,
+   "pct": -10.16,
+   "amount_eok": 178,
+   "marcap_jo": 0.65
+  }
+ ],
+ "amount": [
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "close": 180100,
+   "pct": 0.67,
+   "amount_eok": 17505,
+   "marcap_jo": 1052.91
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "close": 1183000,
+   "pct": 0.08,
+   "amount_eok": 11044,
+   "marcap_jo": 836.14
+  },
+  {
+   "code": "0091L0",
+   "name": "엔키화이트햇",
+   "market": "KOSDAQ",
+   "close": 99850,
+   "pct": 16.92,
+   "amount_eok": 6012,
+   "marcap_jo": 1.06
+  },
+  {
+   "code": "0159M0",
+   "name": "엠디에스코리아",
+   "market": "KOSDAQ",
+   "close": 14840,
+   "pct": 29.04,
+   "amount_eok": 5114,
+   "marcap_jo": 0.11
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "market": "KOSPI",
+   "close": 153100,
+   "pct": -1.23,
+   "amount_eok": 4977,
+   "marcap_jo": 122.84
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "market": "KOSPI",
+   "close": 924500,
+   "pct": -1.96,
+   "amount_eok": 3032,
+   "marcap_jo": 69.05
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "close": 55600,
+   "pct": 7.13,
+   "amount_eok": 2483,
+   "marcap_jo": 35.62
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "market": "KOSPI",
+   "close": 313500,
+   "pct": -0.79,
+   "amount_eok": 2168,
+   "marcap_jo": 63.79
+  },
+  {
+   "code": "053800",
+   "name": "안랩",
+   "market": "KOSDAQ",
+   "close": 357000,
+   "pct": 4.23,
+   "amount_eok": 1892,
+   "marcap_jo": 3.97
+  },
+  {
+   "code": "356680",
+   "name": "엑스게이트",
+   "market": "KOSDAQ",
+   "close": 29950,
+   "pct": -11.91,
+   "amount_eok": 1704,
+   "marcap_jo": 0.85
+  }
+ ],
+ "breadth": {
+  "up": 951,
+  "down": 1568,
+  "flat": 135
+ },
+ "filter": "주식만(ETF·ETN 제외), 시가총액 1,000억 원 이상·거래대금 50억 원 이상",
+ "universe": 4342,
  "flows": {
-  "error": "flows 수집 실패"
+  "KOSPI": {
+   "date": "2026-12-23",
+   "개인": -6394,
+   "외국인": 58,
+   "기관": 6289,
+   "기타법인": 47
+  },
+  "KOSDAQ": {
+   "date": "2026-12-23",
+   "개인": 1423,
+   "외국인": -934,
+   "기관": -509,
+   "기타법인": 20
+  }
  },
  "source": "다음 금융(finance.daum.net) 공개 시세"
 }
