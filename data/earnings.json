@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-24 12:29",
+ "updated": "2026-12-24 23:30",
  "status": "정상",
  "criteria": "영업이익(3개월) 10억 원 이상이면서 전분기 대비 +50% 이상, 전년 동기 대비 +50% 이상, 또는 흑자전환",
  "feed": [
+  {
+   "rcept_no": "20261224800189",
+   "rcept_dt": "20261224",
+   "corp_name": "지역난방공사",
+   "stock_code": "071320",
+   "corp_cls": "Y",
+   "report_nm": "영업(잠정)실적(공정공시)",
+   "kind": "잠정실적"
+  },
+  {
+   "rcept_no": "20261224000546",
+   "rcept_dt": "20261224",
+   "corp_name": "성일하이텍",
+   "stock_code": "365340",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261224000526",
+   "rcept_dt": "20261224",
+   "corp_name": "오에스피",
+   "stock_code": "368970",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261224000495",
+   "rcept_dt": "20261224",
+   "corp_name": "오에스피",
+   "stock_code": "368970",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2024.12)",
+   "kind": "정기보고서"
+  },
+  {
+   "rcept_no": "20261224000467",
+   "rcept_dt": "20261224",
+   "corp_name": "오에스피",
+   "stock_code": "368970",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]사업보고서 (2023.12)",
+   "kind": "정기보고서"
+  },
   {
    "rcept_no": "20261222000662",
    "rcept_dt": "20261222",
@@ -3554,51 +3599,6 @@
    "rcept_dt": "20261116",
    "corp_name": "에피소드컴퍼니",
    "stock_code": "317530",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001903",
-   "rcept_dt": "20261116",
-   "corp_name": "지니너스",
-   "stock_code": "389030",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001899",
-   "rcept_dt": "20261116",
-   "corp_name": "아시아경제",
-   "stock_code": "127710",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001897",
-   "rcept_dt": "20261116",
-   "corp_name": "초록뱀미디어",
-   "stock_code": "047820",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001895",
-   "rcept_dt": "20261116",
-   "corp_name": "펨트론",
-   "stock_code": "168360",
-   "corp_cls": "K",
-   "report_nm": "분기보고서 (2026.09)",
-   "kind": "정기보고서"
-  },
-  {
-   "rcept_no": "20261116001894",
-   "rcept_dt": "20261116",
-   "corp_name": "라이온켐텍",
-   "stock_code": "171120",
    "corp_cls": "K",
    "report_nm": "분기보고서 (2026.09)",
    "kind": "정기보고서"
