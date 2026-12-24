@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 23:30",
+ "updated": "2026-12-25 01:03",
  "latest": "2026-12-24",
  "summary": {
   "total": 6,
@@ -630,57 +630,6 @@
     "AI 카메라, 국내를 넘어 글로벌로"
    ],
    "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655021",
-   "move": "없음"
-  },
-  {
-   "idx": 655002,
-   "date": "2026-12-17",
-   "title": "한미글로벌(053690) 미국 Otak 매각 관련 코멘트",
-   "name": "한미글로벌",
-   "code": "053690",
-   "target": 31000,
-   "opinion": "Buy",
-   "author": "송유림",
-   "broker": "한화투자증권",
-   "points": [
-    "미국 Otak 매각 관련 코멘트"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655002",
-   "move": "신규"
-  },
-  {
-   "idx": 654998,
-   "date": "2026-12-17",
-   "title": "기가비스(420770) NDR 후기: 길어지는 호황, 멀어지는 정점",
-   "name": "기가비스",
-   "code": "420770",
-   "target": 180000,
-   "opinion": "Buy",
-   "author": "양승수,김지오",
-   "broker": "메리츠증권",
-   "points": [
-    "NDR 후기: 길어지는 호황, 멀어지는 정점"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654998",
-   "prev": 180000,
-   "prev_date": "2026-11-17",
-   "chg": 0.0,
-   "move": "유지"
-  },
-  {
-   "idx": 654997,
-   "date": "2026-12-17",
-   "title": "아스트(067390) 탐방노트: 다시 활주로 위로",
-   "name": "아스트",
-   "code": "067390",
-   "target": null,
-   "opinion": "Not Rated",
-   "author": "정지수,박건영",
-   "broker": "메리츠증권",
-   "points": [
-    "탐방노트: 다시 활주로 위로"
-   ],
-   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654997",
    "move": "없음"
   }
  ],
