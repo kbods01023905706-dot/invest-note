@@ -1,12 +1,114 @@
 {
- "updated": "2026-12-24 06:58",
- "latest": "2026-12-23",
+ "updated": "2026-12-24 12:32",
+ "latest": "2026-12-24",
  "summary": {
   "total": 6,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 655147,
+   "date": "2026-12-24",
+   "title": "삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주!",
+   "name": "삼성E&A",
+   "code": "028050",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "김도엽",
+   "broker": "유안타증권",
+   "points": [
+    "가이던스 달성은 무난! 다음은 2027년 수주!"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655147",
+   "prev": 85000,
+   "prev_date": "2026-12-18",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655145,
+   "date": "2026-12-24",
+   "title": "CJ대한통운(000120) CEO Investor Day Key Takeaways",
+   "name": "CJ대한통운",
+   "code": "000120",
+   "target": 90000,
+   "opinion": "Buy",
+   "author": "이재혁",
+   "broker": "LS증권",
+   "points": [
+    "CEO Investor Day Key Takeaways"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655145",
+   "prev": 90000,
+   "prev_date": "2026-10-19",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655138,
+   "date": "2026-12-24",
+   "title": "에이직랜드(445090) 메모리향 양산 확대, 본격적인 실적 성장",
+   "name": "에이직랜드",
+   "code": "445090",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "이나연,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "메모리향 양산 확대, 본격적인 실적 성장"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655138",
+   "move": "없음"
+  },
+  {
+   "idx": 655137,
+   "date": "2026-12-24",
+   "title": "애니플러스(310200) 본격화되는 사업모델 전환",
+   "name": "애니플러스",
+   "code": "310200",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "김태현,김혜인",
+   "broker": "한국IR협의회",
+   "points": [
+    "본격화되는 사업모델 전환"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655137",
+   "move": "없음"
+  },
+  {
+   "idx": 655136,
+   "date": "2026-12-24",
+   "title": "아이언디바이스(464500) 오디오를 넘어 전력제어 IC로",
+   "name": "아이언디바이스",
+   "code": "464500",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "오정하,권지승",
+   "broker": "한국IR협의회",
+   "points": [
+    "오디오를 넘어 전력제어 IC로"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655136",
+   "move": "없음"
+  },
+  {
+   "idx": 655134,
+   "date": "2026-12-24",
+   "title": "달바글로벌(483650) 성장의 속도 조절, 글로벌 확장은 지속",
+   "name": "달바글로벌",
+   "code": "483650",
+   "target": 230000,
+   "opinion": "Buy",
+   "author": "박신애,김건우",
+   "broker": "메리츠증권",
+   "points": [
+    "성장의 속도 조절, 글로벌 확장은 지속"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655134",
+   "move": "신규"
+  },
   {
    "idx": 655123,
    "date": "2026-12-23",
