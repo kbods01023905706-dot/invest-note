@@ -1,12 +1,104 @@
 {
- "updated": "2026-12-28 06:58",
- "latest": "2026-12-24",
+ "updated": "2026-12-28 11:57",
+ "latest": "2026-12-28",
  "summary": {
-  "total": 6,
+  "total": 5,
   "up": 0,
-  "down": 0
+  "down": 3
  },
  "items": [
+  {
+   "idx": 655172,
+   "date": "2026-12-28",
+   "title": "삼성전자(005930) 타이밍보다는 밸류에이션으로 접근",
+   "name": "삼성전자",
+   "code": "005930",
+   "target": 290000,
+   "opinion": "Buy",
+   "author": "고의영",
+   "broker": "iM증권",
+   "points": [
+    "타이밍보다는 밸류에이션으로 접근"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655172",
+   "prev": 370000,
+   "prev_date": "2026-11-04",
+   "chg": -21.6,
+   "move": "하향"
+  },
+  {
+   "idx": 655161,
+   "date": "2026-12-28",
+   "title": "기아(000270) 멀티플 반전 요소를 기다리는 ’27년",
+   "name": "기아",
+   "code": "000270",
+   "target": 180000,
+   "opinion": "Buy",
+   "author": "김성래",
+   "broker": "한화투자증권",
+   "points": [
+    "멀티플 반전 요소를 기다리는 ’27년"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655161",
+   "prev": 210000,
+   "prev_date": "2026-11-02",
+   "chg": -14.3,
+   "move": "하향"
+  },
+  {
+   "idx": 655160,
+   "date": "2026-12-28",
+   "title": "현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년",
+   "name": "현대차",
+   "code": "005380",
+   "target": 490000,
+   "opinion": "Buy",
+   "author": "김성래",
+   "broker": "한화투자증권",
+   "points": [
+    "실적보단 밸류에이션 매력도 부각이 중요할 ’27년"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655160",
+   "prev": 600000,
+   "prev_date": "2026-10-30",
+   "chg": -18.3,
+   "move": "하향"
+  },
+  {
+   "idx": 655156,
+   "date": "2026-12-28",
+   "title": "한전KPS(051600) 중장기 원전 정비 확대, 실적 턴어라운드 시작",
+   "name": "한전KPS",
+   "code": "051600",
+   "target": 49000,
+   "opinion": "Buy",
+   "author": "허민호",
+   "broker": "대신증권",
+   "points": [
+    "중장기 원전 정비 확대, 실적 턴어라운드 시작"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655156",
+   "prev": 49000,
+   "prev_date": "2026-11-24",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655153,
+   "date": "2026-12-28",
+   "title": "티씨케이(064760) 높아지는 이익, 낮아지는 눈높이",
+   "name": "티씨케이",
+   "code": "064760",
+   "target": 250000,
+   "opinion": "Buy",
+   "author": "손인준",
+   "broker": "유진투자증권",
+   "points": [
+    "높아지는 이익, 낮아지는 눈높이"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655153",
+   "move": "신규"
+  },
   {
    "idx": 655147,
    "date": "2026-12-24",
