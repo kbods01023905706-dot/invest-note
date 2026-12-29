@@ -1,12 +1,175 @@
 {
- "updated": "2026-12-29 06:57",
- "latest": "2026-12-28",
+ "updated": "2026-12-29 13:43",
+ "latest": "2026-12-29",
  "summary": {
-  "total": 5,
+  "total": 10,
   "up": 0,
-  "down": 3
+  "down": 0
  },
  "items": [
+  {
+   "idx": 655188,
+   "date": "2026-12-29",
+   "title": "서진시스템(178320) 투자 매력 높아진 지금이 비중 확대 시점",
+   "name": "서진시스템",
+   "code": "178320",
+   "target": 70000,
+   "opinion": "매수",
+   "author": "나승두",
+   "broker": "SK증권",
+   "points": [
+    "투자 매력 높아진 지금이 비중 확대 시점"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655188",
+   "prev": 70000,
+   "prev_date": "2026-09-28",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655186,
+   "date": "2026-12-29",
+   "title": "CJ프레시웨이(051500) 밥 잘 해주는 급식, 장 잘 봐주는 식봄",
+   "name": "CJ프레시웨이",
+   "code": "051500",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "서진경,이금민",
+   "broker": "한국IR협의회",
+   "points": [
+    "밥 잘 해주는 급식, 장 잘 봐주는 식봄"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655186",
+   "move": "없음"
+  },
+  {
+   "idx": 655185,
+   "date": "2026-12-29",
+   "title": "마키나락스(477850) 제조, 국방 AI 플랫폼 기업",
+   "name": "마키나락스",
+   "code": "477850",
+   "target": null,
+   "opinion": "투자의견없음",
+   "author": "김선호,홍소현",
+   "broker": "한국IR협의회",
+   "points": [
+    "제조, 국방 AI 플랫폼 기업"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655185",
+   "move": "없음"
+  },
+  {
+   "idx": 655181,
+   "date": "2026-12-29",
+   "title": "NC(036570) 한국 대표 클래식 IP 보유",
+   "name": "NC",
+   "code": "036570",
+   "target": 250000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "한국 대표 클래식 IP 보유"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655181",
+   "move": "신규"
+  },
+  {
+   "idx": 655180,
+   "date": "2026-12-29",
+   "title": "컴투스(078340) 야구로 기본은 하는 회사, RPG가 더하는 이익",
+   "name": "컴투스",
+   "code": "078340",
+   "target": 45000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "야구로 기본은 하는 회사, RPG가 더하는 이익"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655180",
+   "move": "신규"
+  },
+  {
+   "idx": 655179,
+   "date": "2026-12-29",
+   "title": "크래프톤(259960) 배틀그라운드, 원툴이 아닌 플랫폼",
+   "name": "크래프톤",
+   "code": "259960",
+   "target": 280000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "배틀그라운드, 원툴이 아닌 플랫폼"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655179",
+   "move": "신규"
+  },
+  {
+   "idx": 655178,
+   "date": "2026-12-29",
+   "title": "더블유게임즈(192080) 불황 속에 찾게 되는 카지노 게임",
+   "name": "더블유게임즈",
+   "code": "192080",
+   "target": 85000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "불황 속에 찾게 되는 카지노 게임"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655178",
+   "move": "신규"
+  },
+  {
+   "idx": 655177,
+   "date": "2026-12-29",
+   "title": "시프트업(462870) 서브컬처 승리의 여신 반복되는 강림의 가능성",
+   "name": "시프트업",
+   "code": "462870",
+   "target": 35000,
+   "opinion": "Buy",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "서브컬처 승리의 여신 반복되는 강림의 가능성"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655177",
+   "move": "신규"
+  },
+  {
+   "idx": 655176,
+   "date": "2026-12-29",
+   "title": "펄어비스(263750) 사막에서 축적한 기술력",
+   "name": "펄어비스",
+   "code": "263750",
+   "target": 34000,
+   "opinion": "marketperform",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "사막에서 축적한 기술력"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655176",
+   "move": "신규"
+  },
+  {
+   "idx": 655175,
+   "date": "2026-12-29",
+   "title": "카카오게임즈(293490) 운영자금 수혈 이후 사업 정상화 시도 중",
+   "name": "카카오게임즈",
+   "code": "293490",
+   "target": 13000,
+   "opinion": "marketperform",
+   "author": "정해창",
+   "broker": "대신증권",
+   "points": [
+    "운영자금 수혈 이후 사업 정상화 시도 중"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655175",
+   "move": "신규"
+  },
   {
    "idx": 655172,
    "date": "2026-12-28",
