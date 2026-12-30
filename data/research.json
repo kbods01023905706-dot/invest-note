@@ -1,12 +1,66 @@
 {
- "updated": "2026-12-30 06:57",
- "latest": "2026-12-29",
+ "updated": "2026-12-30 12:36",
+ "latest": "2026-12-30",
  "summary": {
-  "total": 10,
+  "total": 3,
   "up": 0,
   "down": 0
  },
  "items": [
+  {
+   "idx": 655201,
+   "date": "2026-12-30",
+   "title": "금호타이어(073240) 선반영된 악재, 재반영될 호재",
+   "name": "금호타이어",
+   "code": "073240",
+   "target": 8000,
+   "opinion": "Buy",
+   "author": "김귀연, 박서영",
+   "broker": "대신증권",
+   "points": [
+    "선반영된 악재, 재반영될 호재"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655201",
+   "prev": 8000,
+   "prev_date": "2026-10-30",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655200,
+   "date": "2026-12-30",
+   "title": "한전KPS(051600) 중장기 원전 정비 확대, 실적 턴어라운드 시작",
+   "name": "한전KPS",
+   "code": "051600",
+   "target": 49000,
+   "opinion": "Buy",
+   "author": "허민호",
+   "broker": "대신증권",
+   "points": [
+    "중장기 원전 정비 확대, 실적 턴어라운드 시작"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655200",
+   "prev": 49000,
+   "prev_date": "2026-12-28",
+   "chg": 0.0,
+   "move": "유지"
+  },
+  {
+   "idx": 655198,
+   "date": "2026-12-30",
+   "title": "티엘비(356860) 메모리 기판, 새로운 업사이클의 주인공",
+   "name": "티엘비",
+   "code": "356860",
+   "target": null,
+   "opinion": "Buy",
+   "author": "양승수",
+   "broker": "메리츠증권",
+   "points": [
+    "메모리 기판, 새로운 업사이클의 주인공"
+   ],
+   "pdf": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655198",
+   "move": "없음"
+  },
   {
    "idx": 655188,
    "date": "2026-12-29",
